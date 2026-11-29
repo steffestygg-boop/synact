@@ -1,13 +1,7 @@
 {
-  "updated_at": "2026-11-28T08:09:10+00:00",
+  "updated_at": "2026-11-29T08:10:07+00:00",
   "feed": "Google News RSS – automatically aggregated headlines, not independently verified",
   "items": [
-    {
-      "title": "Synact Pharmas vd Jeppe Øvlesen köper aktier för 0,3 miljoner kronor - Börsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQlFpMkR0QWFsdThaQ3k4ZWVScnRQRGdNZ0lycllXWXdBSkZ1Wlpob1ZWSnRkSEpQMEJxV0dybEJZY2NuWmFQTEFNYWUya2kyZHZyNlpRa3k2S3prV1RtTTIyVERIa0dLQjkxVDNRX29IaEZOOTljM2V1UFVieUMzdEhoZFRQeXdLaTJvT2thd1dwbmZ0Z3VCNkZZVVRsNXpK?oc=5",
-      "date": "2026-11-18",
-      "source": "Börsvärlden"
-    },
     {
       "title": "SynAct skärper sina fas III-planer för resomelagon - Biostock",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFZaSjJzeWJfak1OcU9vQWtFTFNmVXJNMzZCV3FOeHN4anh5UzdMUEx2aVNQYkczNVZwb0ZnWUFYNzctbzlwbDh1X29uYk1SMUdlMEpQbkhhaDZvVkhlQWRhSmdfbnpMbDMwdzJlUmphOVMxcGNMTlRKOFowY3RhdW1qdG5sdw?oc=5",
@@ -21,16 +15,16 @@
       "source": "Biostock"
     },
     {
+      "title": "SynAct Pharma signs first dengue drug deal - www.lifesciencefocus.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb29TTGFFcW03SDVubmVma095MDdsM2ExTlJ2UHN5aE9HX2lmN0NCUGVQSUFFSWRELWlOWDVJZVVxeHRmUC1CUWU5NnVOVm9YVGRiOTVLYmZBbEJCemNLckNVMWRSYlNQaVJYbTh5a2dqZFVSR0VlRl9QTUt1QWtsQkpYaGZ4MGxHSEc2ZzVoMVVNc09NTWg5Z1I1ZDM?oc=5",
+      "date": "2026-10-29",
+      "source": "www.lifesciencefocus.com"
+    },
+    {
       "title": "Synact Pharma stiger efter Brasilienavtal - DI",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wZHA3VWJ2YW01djZ5aU16WmxpOGZnY3UxeXhscHNDcDJaSXh2djFIRmc2VzNNUjh6T1Y4UVZYbDdLRzcyZU05bWdaNnFweWVCcGQxWGtsc0ZJMVJGaXhHcThHanZ5MUxXOXFXNGNWeGxXWTg?oc=5",
       "date": "2026-10-27",
       "source": "DI"
-    },
-    {
-      "title": "Stockholmsbörsen steg 0,2% — Synact rusade - Placera.se",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUNwbzBkaGdObmhSNjlaVVY2WTJVUXJpTml0a3FsX2VwakFNNkxPSktIWkd2QlloTS1BVXBDRlRnMlpzNGREWlEzaTIxRHdMdkpQVklITnYzcUJ5Q0prZEZfQnk0Sm1lS3RyUXBud1lHek9MamZsaW55Mm16YVYySlRmdHlrREhJdFhUaXltLVl3cTJoWV94TUQ4RDM?oc=5",
-      "date": "2026-09-07",
-      "source": "Placera.se"
     }
   ]
 }
