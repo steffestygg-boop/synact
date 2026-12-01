@@ -204,7 +204,7 @@ class MFNListingParser(HTMLParser):
         title = re.sub(r"\s+", " ", " ".join(fragments)).strip()
         matches = re.findall(r"20\d{2}-\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2}", context)
         if title and matches:
-            self.entries.append((matches[-1], title, url))
+            self.entries.append((" ".join(matches[-1].split()), title, url.removesuffix(".iframe")))
         self.text_before = (self.text_before + " " + title)[-3000:]
         self.anchor = None
 
@@ -231,7 +231,7 @@ def issuer_press_events(start, end, slug):
                 " meddelar ", " avgår ", " förvärvat ", " kallar ",
                 " lämnar ", " styrelse", " publicerar ", " tecknings",
                 " har ", " från ", " villkor ", " till ", " fas ",
-                " bolaget ", " fortsatt ", " på "))
+                " bolaget ", " fortsatt ", " på ", "valberedning", " inleder ", " inför "))
             if timestamp not in selected or is_swedish > selected[timestamp][0]:
                 selected[timestamp] = (is_swedish, title, original)
         results = []

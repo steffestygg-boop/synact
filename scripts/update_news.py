@@ -22,12 +22,17 @@ def main():
     for item in releases + headlines:
         if item["url"] not in items:
             items[item["url"]] = {key: item[key] for key in ("title", "url", "source", "date")}
-            if item.get("published_at"):
-                items[item["url"]]["published_at"] = item["published_at"]
+        if item.get("published_at"):
+            items[item["url"]]["published_at"] = item["published_at"]
     ordered = sorted(items.values(), key=lambda i: (i["date"], i.get("published_at", ""), bool(i.get("verified"))), reverse=True)
     visible = []
+    seen_titles = set()
     auto_count = 0
     for item in ordered:
+        headline = (item["date"], item["title"].casefold(), item["source"].casefold())
+        if headline in seen_titles:
+            continue
+        seen_titles.add(headline)
         if not item.get("verified"):
             if auto_count >= 24:
                 continue

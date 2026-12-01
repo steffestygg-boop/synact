@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T09:40:30+01:00",
+  "updated_at": "2026-12-01T09:45:49+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -8,7 +8,8 @@
       "url": "https://mfn.se/a/synact-pharma/valberedning-utsedd-infor-arsstamman-2027-i-synact-pharma-ab",
       "source": "SynAct Pharma",
       "summary": "Valberedningen inför årsstämman den 10 juni består av styrelseordföranden och representanter för TJ Biotech, Sanos Group och Hunter Capital.",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-18 11:50:00"
     },
     {
       "date": "2026-11-18",
@@ -16,7 +17,8 @@
       "url": "https://mfn.se/a/synact-pharma/synact-pharma-pakallar-andra-tranchen-av-fenja-capital-ii-a-s-finansieringsfacilitet-samt-beslutar-om-en-riktad-emission-av-konvertibler-till-fenja",
       "source": "SynAct Pharma",
       "summary": "Den andra tranchen på 50 Mkr innebär att hela ramen på 100 Mkr har utnyttjats. Styrelsen beslutade samtidigt om konvertibler till Fenja.",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-18 09:45:00"
     },
     {
       "date": "2026-11-16",
@@ -24,7 +26,8 @@
       "url": "https://mfn.se/a/synact-pharma/synact-pharmas-vd-har-forvarvat-aktier-i-bolaget",
       "source": "SynAct Pharma",
       "summary": "Jeppe Øvlesen förvärvade aktierna på Nasdaq Stockholm.",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-16 16:25:00"
     },
     {
       "date": "2026-11-16",
@@ -32,7 +35,42 @@
       "url": "https://mfn.se/a/synact-pharma/sten-sorensen-avgar-fran-synact-pharmas-styrelse",
       "source": "SynAct Pharma",
       "summary": "Sörensen avgår som styrelseledamot för att fokusera på sina operativa åtaganden.",
-      "verified": true
+      "verified": true,
+      "published_at": "2026-11-16 07:00:00"
+    },
+    {
+      "title": "Sten Sörensen lämnar SynAct Pharmas styrelse",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lRkM1WEdYZFRuRmpyT3g0a1lQZkw4QUJ3R3JpZkpUYVZSODV3enBjWUhYZzR6UFRxNXY0cnBGYUxFTjl3NlpGSGduQnREaDR3eVc0a3VQWkk2aU9jWk14a3RCMzhSVzNwYUx1RUdRazhRaHI3S3ZNeTNHSVlYdw?oc=5",
+      "source": "Biostock",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "SynAct Pharma meddelar Notice of Allowance för ett amerikanskt patent som omfattar resomelagon-tabletten",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharma-meddelar-notice-of-allowance-for-ett-amerikanskt-patent-som-omfattar-resomelagon-tabletten",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-13",
+      "published_at": "2026-11-13 08:00:00"
+    },
+    {
+      "title": "SynAct Pharma meddelar att bolaget kommer att delta och presentera vid kommande investerarkonferenser",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharma-meddelar-att-bolaget-kommer-att-delta-och-presentera-vid-kommande-investerarkonferenser",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-04",
+      "published_at": "2026-11-04 15:00:00"
+    },
+    {
+      "title": "SynAct Pharma meddelar att BioVal BioStock Analytics inleder analysbevakning av bolaget",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharma-meddelar-att-bioval-biostock-analytics-inleder-analysbevakning-av-bolaget",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-03",
+      "published_at": "2026-11-03 15:36:00"
+    },
+    {
+      "title": "SynAct Pharma publicerar delårsrapport för tredje kvartalet 2026",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharma-publicerar-delarsrapport-for-tredje-kvartalet-2026",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-11-03",
+      "published_at": "2026-11-03 07:30:00"
     },
     {
       "title": "SynAct skärper sina fas III-planer för resomelagon - Biostock",
@@ -53,10 +91,58 @@
       "source": "www.lifesciencefocus.com"
     },
     {
+      "title": "SynAct Pharma signs first commercial partnership for resomelagon with leading Brazilian pharmaceutical company",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharma-signs-first-commercial-partnership-for-resomelagon-with-leading-brazilian-pharmaceutical-company",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-10-27",
+      "published_at": "2026-10-27 14:55:00"
+    },
+    {
       "title": "Synact Pharma stiger efter Brasilienavtal - DI",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wZHA3VWJ2YW01djZ5aU16WmxpOGZnY3UxeXhscHNDcDJaSXh2djFIRmc2VzNNUjh6T1Y4UVZYbDdLRzcyZU05bWdaNnFweWVCcGQxWGtsc0ZJMVJGaXhHcThHanZ5MUxXOXFXNGNWeGxXWTg?oc=5",
       "date": "2026-10-27",
       "source": "DI"
+    },
+    {
+      "title": "SynAct Pharma | Investing in Life Science 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9od3F6aHZHR3BUQjVkZ3BfamNfU0M3MnI5MEVzNDUzT2ZobkdTLVJ5c3k0V19MTUx5OGVKck5UYUZleTFiMVYwR2FlSVFrM08xbDJsellFZ3NmZWdKSW1uTUVKc1dtWmtqbjhHRDVOXzRBS1FsaV84ckMwVFRUUQ?oc=5",
+      "source": "Biostock",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "SynAct Pharma medverkar på investerar- och partnerkonferenser",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharma-medverkar-pa-investerar-och-partnerkonferenser",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-09-22",
+      "published_at": "2026-09-22 07:00:00"
+    },
+    {
+      "title": "WHO identifierar resomelagon som en av sex läkemedelskandidater mot denguefeber med evidens som stödjer fortsatt klinisk utveckling",
+      "url": "https://mfn.se/a/synact-pharma/who-identifierar-resomelagon-som-en-av-sex-lakemedelskandidater-mot-denguefeber-med-evidens-som-stodjer-fortsatt-klinisk-utveckling",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-09-16",
+      "published_at": "2026-09-16 11:35:00"
+    },
+    {
+      "title": "Ytterligare analys av fas 2b-studien ADVANCE stärker resultaten från fas 2b-studien EXPAND och stödjer utveckling i fas 3 - diskussioner med FDA om studiedesign planeras till Q4 2026",
+      "url": "https://mfn.se/a/synact-pharma/ytterligare-analys-av-fas-2b-studien-advance-starker-resultaten-fran-fas-2b-studien-expand-och-stodjer-utveckling-i-fas-3-diskussioner-med-fda-om-studiedesign-planeras-till-q4-2026",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-09-07",
+      "published_at": "2026-09-07 11:00:00"
+    },
+    {
+      "title": "SynAct om fas III-planerna efter nya ADVANCE-data",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3Bzb1dQVk9rXzNCV1ZDMFp2TmxsNFhPZDZSMDQwWC05VmQzT19RMWwtWGNwQ3REeU5wVVZLSU4ydlpJSEprUnBELUtlbUxtX1MybW1VQkNQdnotTi1PZ0JIc3FSTVRnMmw1VU9vOE5nRnhNUzhnTWszdUJteW5Fc3JDdHg?oc=5",
+      "source": "Biostock",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "SynAct Pharma's CEO and CSO sell shares",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharmas-ceo-and-cso-sell-shares",
+      "source": "MFN · bolagets pressmeddelande",
+      "date": "2026-09-03",
+      "published_at": "2026-09-03 07:30:00"
     }
-  ]
+  ],
+  "source_errors": []
 }
