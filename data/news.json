@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-11-30T08:34:47+00:00",
-  "feed": "Google News RSS – automatically aggregated headlines, not independently verified",
+  "updated_at": "2026-12-01T09:40:30+01:00",
+  "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
+    {
+      "date": "2026-11-18",
+      "title": "SynAct utser valberedning inför årsstämman 2027",
+      "url": "https://mfn.se/a/synact-pharma/valberedning-utsedd-infor-arsstamman-2027-i-synact-pharma-ab",
+      "source": "SynAct Pharma",
+      "summary": "Valberedningen inför årsstämman den 10 juni består av styrelseordföranden och representanter för TJ Biotech, Sanos Group och Hunter Capital.",
+      "verified": true
+    },
+    {
+      "date": "2026-11-18",
+      "title": "SynAct utnyttjar resterande 50 Mkr i Fenja-avtalet",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharma-pakallar-andra-tranchen-av-fenja-capital-ii-a-s-finansieringsfacilitet-samt-beslutar-om-en-riktad-emission-av-konvertibler-till-fenja",
+      "source": "SynAct Pharma",
+      "summary": "Den andra tranchen på 50 Mkr innebär att hela ramen på 100 Mkr har utnyttjats. Styrelsen beslutade samtidigt om konvertibler till Fenja.",
+      "verified": true
+    },
+    {
+      "date": "2026-11-16",
+      "title": "SynActs vd köper 20 313 aktier",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharmas-vd-har-forvarvat-aktier-i-bolaget",
+      "source": "SynAct Pharma",
+      "summary": "Jeppe Øvlesen förvärvade aktierna på Nasdaq Stockholm.",
+      "verified": true
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Sten Sörensen lämnar SynActs styrelse",
+      "url": "https://mfn.se/a/synact-pharma/sten-sorensen-avgar-fran-synact-pharmas-styrelse",
+      "source": "SynAct Pharma",
+      "summary": "Sörensen avgår som styrelseledamot för att fokusera på sina operativa åtaganden.",
+      "verified": true
+    },
     {
       "title": "SynAct skärper sina fas III-planer för resomelagon - Biostock",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFZaSjJzeWJfak1OcU9vQWtFTFNmVXJNMzZCV3FOeHN4anh5UzdMUEx2aVNQYkczNVZwb0ZnWUFYNzctbzlwbDh1X29uYk1SMUdlMEpQbkhhaDZvVkhlQWRhSmdfbnpMbDMwdzJlUmphOVMxcGNMTlRKOFowY3RhdW1qdG5sdw?oc=5",

@@ -1,7 +1,8 @@
 name: Uppdatera SynAct-nyheter
 on:
   schedule:
-    - cron: '0 7,8 * * *'
+    - cron: '0 7 * * *'
+    - cron: '0 8 * * *'
   push:
     branches: [main]
     paths: ['scripts/update_market_data.py']
@@ -15,9 +16,11 @@ jobs:
       - name: Kontrollera klockan i Stockholm
         id: stockholm_time
         env:
+          SCHEDULE: ${{ github.event.schedule }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
-          if [ "$EVENT_NAME" != "schedule" ] || [ "$(TZ=Europe/Stockholm date +%H)" = "09" ]; then
+          utc_hour=$(TZ=Europe/Stockholm date -d "09:00" +%s | xargs -I{} date -u -d @{} +%-H)
+          if [ "$EVENT_NAME" != "schedule" ] || [ "$SCHEDULE" = "0 $utc_hour * * *" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"

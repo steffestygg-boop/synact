@@ -1,50 +1,43 @@
-"""Fetch public Google News RSS items about SynAct Pharma and resomelagon.
-RSS headlines are not independent clinical verification.
-"""
+"""Refresh the chronological news feed from issuer releases and Swedish news search."""
 import datetime as dt
-import email.utils
 import json
-import pathlib
-import urllib.parse
-import urllib.request
-import xml.etree.ElementTree as ET
 
-ROOT = pathlib.Path(__file__).resolve().parents[1]
-QUERY = '("SynAct Pharma" OR "resomelagon" OR "AP1189") when:90d'
-URL = 'https://news.google.com/rss/search?' + urllib.parse.urlencode(
-    {'q': QUERY, 'hl': 'sv', 'gl': 'SE', 'ceid': 'SE:sv'})
-req = urllib.request.Request(
-    URL, headers={'User-Agent': 'Mozilla/5.0 (compatible; SynActTracker/1.0)'})
-with urllib.request.urlopen(req, timeout=25) as response:
-    content = response.read()
-root = ET.fromstring(content)
+from update_weekly_news import CONFIG, DATA, ISSUER, LOCAL_TZ, issuer_press_events, rss_events
 
-items = []
-seen = set()
-for item in root.findall('./channel/item'):
-    title = (item.findtext('title') or '').strip()
-    link = (item.findtext('link') or '').strip()
-    published = (item.findtext('pubDate') or '').strip()
-    source = (item.findtext('source') or '').strip()
-    if not title or not link or link in seen:
-        continue
-    if 'synact' not in title.casefold() and 'resomelagon' not in title.casefold() and 'ap1189' not in title.casefold():
-        continue
-    seen.add(link)
-    try:
-        date = email.utils.parsedate_to_datetime(published).astimezone(dt.timezone.utc).date().isoformat()
-    except (ValueError, TypeError, IndexError):
-        date = ''
-    items.append({'title': title, 'url': link, 'date': date, 'source': source})
-items.sort(key=lambda item: item['date'], reverse=True)
-items = items[:16]
-if not items:
-    raise RuntimeError('No matching RSS items; preserving existing news data')
-payload = {
-  'updated_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
-  'feed': 'Google News RSS – automatically aggregated headlines, not independently verified',
-  'items': items
-}
-(ROOT / 'data' / 'news.json').write_text(
-    json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-print('Saved', len(items), 'SynAct news headlines')
+SLUG = {"cereno": "cereno-scientific", "isofol": "isofol-medical", "synact": "synact-pharma"}[ISSUER]
+
+
+def main():
+    path = DATA / "news.json"
+    previous = json.loads(path.read_text(encoding="utf-8"))
+    today = dt.datetime.now(LOCAL_TZ).date()
+    start = today - dt.timedelta(days=90)
+    releases, issuer_errors = issuer_press_events(start, today, SLUG)
+    headlines, rss_errors = rss_events([f'"{ISSUER}" when:90d'], start, today)
+    aliases = CONFIG[ISSUER]["aliases"]
+    headlines = [item for item in headlines if any(a in item["title"].casefold() for a in aliases)]
+    if not releases and not headlines:
+        raise RuntimeError("Ingen källa gav aktuella rubriker. Föregående nyhetsfil bevaras.")
+    items = {item["url"]: item for item in previous["items"]}
+    for item in releases + headlines:
+        if item["url"] not in items:
+            items[item["url"]] = {key: item[key] for key in ("title", "url", "source", "date")}
+            if item.get("published_at"):
+                items[item["url"]]["published_at"] = item["published_at"]
+    ordered = sorted(items.values(), key=lambda i: (i["date"], i.get("published_at", ""), bool(i.get("verified"))), reverse=True)
+    visible = []
+    auto_count = 0
+    for item in ordered:
+        if not item.get("verified"):
+            if auto_count >= 24:
+                continue
+            auto_count += 1
+        visible.append(item)
+    payload = dict(updated_at=dt.datetime.now(LOCAL_TZ).isoformat(timespec="seconds"),
+                   feed="Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
+                   items=visible, source_errors=issuer_errors + rss_errors)
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
