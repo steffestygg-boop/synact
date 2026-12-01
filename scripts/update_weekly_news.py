@@ -21,6 +21,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
+from news_groups import group_news, group_with_sources, headline, language, links
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -224,24 +225,22 @@ def issuer_press_events(start, end, slug):
             date = iso_date(timestamp)
             if not date or not start <= date <= end:
                 continue
-            # Bilingual company releases occur twice with the exact same
-            # publication timestamp. Prefer the Swedish publisher heading.
-            lower = " " + title.casefold() + " "
-            is_swedish = any(word in lower for word in (
-                " meddelar ", " avgår ", " förvärvat ", " kallar ",
-                " lämnar ", " styrelse", " publicerar ", " tecknings",
-                " har ", " från ", " villkor ", " till ", " fas ",
-                " bolaget ", " fortsatt ", " på ", "valberedning", " inleder ", " inför "))
-            if timestamp not in selected or is_swedish > selected[timestamp][0]:
-                selected[timestamp] = (is_swedish, title, original)
-        results = []
-        for timestamp, (_, title, original) in selected.items():
             item = event(title, timestamp[:10], original, "MFN · bolagets pressmeddelande",
                          verified=False, origin="bolagsflöde")
             if item:
                 item["published_at"] = timestamp
-                item["source_note"] = "Direkt hämtad publicerad bolagsrubrik; eventuella detaljer kräver granskning av pressmeddelandet."
-                results.append(item)
+                selected.setdefault(timestamp, {})[original] = item
+        results = []
+        for batch in selected.values():
+            releases = list(batch.values())
+            languages = [language(x["title"]) for x in releases]
+            if len(releases) == 2 and set(languages) == {"sv", "en"}:
+                primary = releases[languages.index("sv")]
+                translated = releases[languages.index("en")]
+                primary["match_titles"] = [headline(translated["title"])]
+                results.append(primary)
+            else:
+                results.extend(releases)
         return results, []
     except (OSError, ValueError, UnicodeError) as exc:
         return [], ["MFN-bolagsflödet kunde inte läsas: " + str(exc)[:120]]
@@ -326,6 +325,7 @@ def collect_events(start, end, config, finance):
                   item.get("source", "Nyhetskälla"), item.get("verified", False),
                   "källgranskad" if item.get("verified", False) else "rubrik")
         if e:
+            e.update(sources=links(item), match_titles=item.get("match_titles", []))
             events.append(e)
     # Completed dated milestones are also traceable original-source events.
     for m in load_milestones():
@@ -354,22 +354,7 @@ def collect_events(start, end, config, finance):
                 e["summary"] = str(a.get("detail", ""))[:330] or e["summary"]
                 events.append(e)
     events = [e for e in events if issuer_matches(e, config)]
-    # Prefer original publisher announcements over Google News mirrors on the
-    # same day, even when the publisher feed has no fulltext summary.
-    events.sort(key=lambda e: (int(e.get("verified", False)),
-                               int(e.get("origin") == "bolagsflöde"),
-                               event_priority(e), e["date"]), reverse=True)
-    deduped = []
-    seen_url = set()
-    for e in events:
-        if e["url"] in seen_url:
-            continue
-        if any(similar(e, prev) for prev in deduped):
-            continue
-        seen_url.add(e["url"])
-        deduped.append(e)
-    deduped.sort(key=lambda e: (e["date"], event_priority(e)), reverse=True)
-    return deduped, 0, errors
+    return events, 0, errors
 
 def snapshot_financing(model, finance):
     risks = finance.get("risk") or {}
@@ -498,6 +483,7 @@ def enrich_events(events):
     result = []
     for raw in events:
         entry = dict(raw)
+        entry["sources"] = links(raw)
         original_title = entry.get("title", "")
         info = curated.get(original_title) or curated_new_titles.get(original_title)
         milestone = milestone_map.get(original_title)
@@ -520,33 +506,9 @@ def enrich_events(events):
             entry["key_facts"] = []
             entry["editorial_verified"] = True
         else:
-            entry["summary"] = ""
-            entry["details"] = ""
-            entry["importance"] = ""
-            entry["key_facts"] = []
-            entry["editorial_verified"] = False
+            entry.setdefault("editorial_verified", False)
         result.append(entry)
-    # Ignore secondary Google News mirrors of the same company's MFN feed
-    # when the original dated issuer announcement is already available.
-    issuer_days = {e["date"] for e in result if e.get("origin") == "bolagsflöde"}
-    result = [e for e in result if not (
-        e.get("origin") != "bolagsflöde" and
-        str(e.get("source", "")).casefold().startswith("mfn") and
-        e.get("date") in issuer_days
-    )]
-    # Two separately syndicated headlines about a single issuer announcement
-    # should become one well-sourced story, not repetitive cards.
-    compact, duplicates = [], set()
-    for e in sorted(result, key=lambda x: (
-          int(x.get("verified", False)), int(x.get("editorial_verified", False)),
-          event_priority(x)), reverse=True):
-        key = (e["date"], e.get("url"))
-        if key in duplicates:
-            continue
-        duplicates.add(key)
-        compact.append(e)
-    compact.sort(key=lambda e: (e["date"], event_priority(e)), reverse=True)
-    return compact
+    return group_news(result)
 
 
 def create_edition(sunday, current, existing, headlines, errors, omitted):
@@ -605,6 +567,23 @@ def weekly_stock_change(start, today, previous=None):
         return previous if previous else {"unavailable": True, "note": "Kursförändring saknas: jämförbara verifierbara dagsstängningar kunde inte hämtas."}
 
 
+def regroup_archive(weeks):
+    by_week = {week["id"]: week for week in weeks}
+    saved = read_json(DATA / "news.json", {}).get("items", [])
+    combined = group_with_sources([e for week in weeks for e in week.get("events", [])], saved)
+    for week in weeks:
+        week["events"] = []
+    for event in combined:
+        key = dt.date.fromisoformat(event["date"]).strftime("%G-W%V")
+        if key in by_week:
+            by_week[key]["events"].append(event)
+        else:
+            # Keep events if their first publication predates the saved archive.
+            weeks[-1]["events"].append(event)
+    for week in weeks:
+        week["intro"] = intro_text(week["events"], week.get("updates", []))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--scheduled", action="store_true", help="Run from a scheduled or manual GitHub workflow")
@@ -653,13 +632,7 @@ def main():
         # Preserve previously discovered items when refreshing the current week.
         old_events = [e for e in previous.get("events", [])
                       if iso_date(e.get("date")) and begin <= iso_date(e.get("date")) <= end] if isinstance(previous, dict) else []
-        by_key = {(e.get("date"), e.get("url") or e.get("title")): e for e in old_events}
-        for e in edition["events"]:
-            key = (e.get("date"), e.get("url") or e.get("title"))
-            by_key[key] = e
-        # Re-enrich historical entries after curation updates, and dedupe stories
-        # with the same primary source across independent news feeds.
-        final_events = enrich_events(list(by_key.values()))
+        final_events = enrich_events(edition["events"] + old_events)
         edition["events"] = sorted(
             [e for e in final_events if iso_date(e.get("date")) and
              begin <= iso_date(e.get("date")) <= end],
@@ -668,6 +641,7 @@ def main():
         edition["stock_change"] = weekly_stock_change(begin, local_now, previous.get("stock_change") if isinstance(previous, dict) else None)
         known[week_id] = edition
     weeks = sorted(known.values(), key=lambda e: e["id"], reverse=True)
+    regroup_archive(weeks)
     payload = {
         "version": 1, "company": CONFIG[ISSUER]["name"],
         "timezone": "Europe/Stockholm",
@@ -692,6 +666,7 @@ def collect_local(start, end, config, finance):
         e = event(x.get("title"), day.isoformat(), x.get("url"), x.get("source"),
                   x.get("verified", False))
         if e and issuer_matches(e, config):
+            e.update(sources=links(x), match_titles=x.get("match_titles", []))
             events.append(e)
     for m in load_milestones():
         day = milestone_date(m.get("date", ""))
@@ -708,15 +683,7 @@ def collect_local(start, end, config, finance):
                 if e:
                     e["summary"] = str(a.get("detail", ""))[:330] or e["summary"]
                     events.append(e)
-    events.sort(key=lambda e: (int(e["verified"]), event_priority(e), e["date"]), reverse=True)
-    result, seen = [], set()
-    for e in events:
-        if e["url"] in seen or any(similar(e, x) for x in result):
-            continue
-        result.append(e)
-        seen.add(e["url"])
-    result.sort(key=lambda e: (e["date"], event_priority(e)), reverse=True)
-    return result, 0, ["Nätkontroll avstängd"]
+    return events, 0, ["Nätkontroll avstängd"]
 
 if __name__ == "__main__":
     main()

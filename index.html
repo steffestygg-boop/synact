@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="./assets/overview.css">
 <script src="./assets/valuation.js"></script>
 <script src="./assets/navigation.js" defer></script>
+<script src="./assets/news.js" defer></script>
 <script src="./assets/week.js" defer></script>
 <style>.valuation-chart-panel svg{display:block;width:100%;height:auto}.valuation .valuation-chart-panel{background:#121f2b;border-radius:12px;padding:12px}.valuation-header,.valuation-legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.valuation-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.chart-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.chart-tile{background:var(--wash);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:12px;text-align:left;cursor:pointer}.chart-tile small,.chart-tile strong{display:block;color:inherit}.chart-tile strong{font-size:1.4rem}.valuation-point{cursor:pointer}</style>
 </head>
@@ -367,20 +368,7 @@ renderTimeline();
 drawValuations(valuations,openInfo);
 function updateCalc(){const sales=Number(document.getElementById('sales').value),margin=Number(document.getElementById('margin').value);const output=document.getElementById('profit-result');output.textContent=Number.isFinite(sales)&&sales>=0&&Number.isFinite(margin)&&margin>=0&&margin<=100?(sales*margin/200).toLocaleString('sv-SE',{minimumFractionDigits:1,maximumFractionDigits:1})+' MUSD':'—';}
 document.getElementById('sales').addEventListener('input',updateCalc);document.getElementById('margin').addEventListener('input',updateCalc);updateCalc();
-(async()=>{
- const status=document.getElementById('news-status');
- try{
-  const response=await fetch('./data/news.json',{cache:'no-store'});if(!response.ok)throw Error(String(response.status));
-  const data=await response.json();const items=(data.items||[]).filter(it=>/synact|resomelagon/i.test(it.title||'')).slice(0,10);
-  const host=document.getElementById('news');const present=new Set([...host.querySelectorAll('a')].map(a=>a.href));
-  let added=0;
-  for(const it of items){if(!/^https:\/\//.test(it.url)||present.has(it.url))continue;
-   const article=document.createElement('article');article.className='news-card';const s=document.createElement('small');s.textContent=[it.date,it.source].filter(Boolean).join(' · ');const h=document.createElement('h3');h.textContent=it.title;const a=document.createElement('a');a.href=it.url;a.rel='noopener noreferrer';a.target='_blank';a.textContent='Läs originalartikeln ↗';article.dataset.date=it.date;article.append(s,h);if(it.summary){const p=document.createElement('p');p.textContent=it.summary;article.append(p)}article.append(a);host.append(article);present.add(it.url);added++;
-  }
-  host.append(...[...host.children].sort((a,b)=>b.dataset.date.localeCompare(a.dataset.date)));
-  status.textContent=added?'Senast uppdaterat: '+new Date(data.updated_at).toLocaleString('sv-SE')+' · '+added+' ytterligare rubriker':'Visar verifierade pressmeddelanden; inga nya RSS-rubriker.';
- }catch(err){status.textContent='Visar verifierade pressmeddelanden. Automatisk RSS är ännu inte tillgänglig.';}
-})();
+
 
 
 /* Reproducible, source-linked calculation explanations shared by SynAct and Isofol.

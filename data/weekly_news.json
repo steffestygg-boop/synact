@@ -3,7 +3,7 @@
   "company": "SynAct Pharma",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-01T11:28:53+01:00",
+  "updated_at": "2026-12-01T11:44:37+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-01",
-      "generated_at": "2026-12-01T11:28:53+01:00",
+      "generated_at": "2026-12-01T11:44:34+01:00",
       "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [],
       "updates": [
@@ -688,9 +688,9 @@
         "baseline_date": "2026-11-27",
         "baseline": 13.78,
         "latest_date": "2026-12-01",
-        "latest": 13.8,
-        "change_sek": 0.02,
-        "change_percent": 0.15,
+        "latest": 13.68,
+        "change_sek": -0.1,
+        "change_percent": -0.73,
         "source_url": "https://finance.yahoo.com/quote/SYNACT.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
@@ -1406,7 +1406,28 @@
           "details": "",
           "editorial_verified": true,
           "key_facts": [],
-          "importance": ""
+          "importance": "",
+          "sources": [
+            {
+              "url": "https://mfn.se/a/synact-pharma/synact-pharma-pakallar-andra-tranchen-av-fenja-capital-ii-a-s-finansieringsfacilitet-samt-beslutar-om-en-riktad-emission-av-konvertibler-till-fenja",
+              "title": "SynAct utnyttjar resterande 50 Mkr i Fenja-avtalet",
+              "source": "SynAct Pharma",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYlhfZXNXcFBfUEZ2am03bVNBMlRYd0hGR1IzY2lGX0V0eFVIX29WVkt3Rnk1Q0Z2TmIwd1lTOE5fSzNWMWNCRjV0Y2VoQWt1TDdMaGZkQjNIYUVSRWNCUWRMRzR1cHdCQkM0UjVMTWZORU1yM1oxc3lxMThQRlhlTm0xeEF3NXVNSXZsd2VSWWZMb2Q5SkpSOFFIdzZpbmIyUGRlZ0pJalVFalE?oc=5",
+              "title": "Synact Pharma utnyttjar resterande 50 miljoner kronor i finansieringsavtal",
+              "source": "Börsvärlden",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "hela fenja ramen utnyttjad ytterligare 50 miljoner kronor",
+            "synact pharma draws down the second tranche of the financing facility with fenja capital ii a s and resolves on a directed issue of convertibles to fenja",
+            "synact pharma påkallar andra tranchen av fenja capital ii a s finansieringsfacilitet samt beslutar om en riktad emission av konvertibler till fenja",
+            "synact pharma utnyttjar resterande 50 miljoner kronor i finansieringsavtal",
+            "synact utnyttjar resterande 50 mkr i fenja avtalet"
+          ]
         },
         {
           "date": "2026-11-18",
@@ -1421,53 +1442,26 @@
           "details": "",
           "editorial_verified": true,
           "key_facts": [],
-          "importance": ""
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Synact Pharma utnyttjar resterande 50 miljoner kronor i finansieringsavtal",
-          "category": "Emission och finansiering",
-          "summary": "",
-          "source": "Börsvärlden",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYlhfZXNXcFBfUEZ2am03bVNBMlRYd0hGR1IzY2lGX0V0eFVIX29WVkt3Rnk1Q0Z2TmIwd1lTOE5fSzNWMWNCRjV0Y2VoQWt1TDdMaGZkQjNIYUVSRWNCUWRMRzR1cHdCQkM0UjVMTWZORU1yM1oxc3lxMThQRlhlTm0xeEF3NXVNSXZsd2VSWWZMb2Q5SkpSOFFIdzZpbmIyUGRlZ0pJalVFalE?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "",
           "importance": "",
-          "key_facts": [],
-          "editorial_verified": false
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Nomination Committee appointed ahead of SynAct Pharma AB AGM 2027",
-          "category": "Övrigt",
-          "summary": "",
-          "source": "MFN · bolagets pressmeddelande",
-          "url": "https://mfn.se/a/synact-pharma/nomination-committee-appointed-ahead-of-synact-pharma-ab-agm-2027.iframe",
-          "verified": false,
-          "origin": "bolagsflöde",
-          "source_note": "Direkt hämtad publicerad bolagsrubrik; eventuella detaljer kräver granskning av pressmeddelandet.",
-          "published_at": "2026-11-18 \n         11:50:00",
-          "details": "",
-          "importance": "",
-          "key_facts": [],
-          "editorial_verified": false
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Valberedning utsedd inför årsstämman 2027 i SynAct Pharma AB - inderes.se",
-          "category": "Övrigt",
-          "summary": "",
-          "source": "inderes.se",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYXAxdnBNU0hZaXpsUS1tU0hPdl9xLTQ3Q2V4YkF4NkZVaDRPWTRxZGl1Mml3a0UwbnUzVE5adFVZdG9weXhWSVp6aW83cXc2WHN0NEZLVGJWRmNpek0yTzl2MHVBMElzdEw4WXVhOFkxdTgwVzIwMGRudTIxQVQxWnk0MXE0Um9HZHBiVDRIc2VRQl9VMEdn?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "",
-          "importance": "",
-          "key_facts": [],
-          "editorial_verified": false
+          "sources": [
+            {
+              "url": "https://mfn.se/a/synact-pharma/valberedning-utsedd-infor-arsstamman-2027-i-synact-pharma-ab",
+              "title": "SynAct utser valberedning inför årsstämman 2027",
+              "source": "SynAct Pharma",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYXAxdnBNU0hZaXpsUS1tU0hPdl9xLTQ3Q2V4YkF4NkZVaDRPWTRxZGl1Mml3a0UwbnUzVE5adFVZdG9weXhWSVp6aW83cXc2WHN0NEZLVGJWRmNpek0yTzl2MHVBMElzdEw4WXVhOFkxdTgwVzIwMGRudTIxQVQxWnk0MXE0Um9HZHBiVDRIc2VRQl9VMEdn?oc=5",
+              "title": "Valberedning utsedd inför årsstämman 2027 i SynAct Pharma AB - inderes.se",
+              "source": "inderes.se",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "nomination committee appointed ahead of synact pharma ab agm 2027",
+            "synact utser valberedning inför årsstämman 2027",
+            "valberedning utsedd inför årsstämman 2027 i synact pharma ab"
+          ]
         },
         {
           "date": "2026-11-16",
@@ -1482,22 +1476,52 @@
           "details": "",
           "editorial_verified": true,
           "key_facts": [],
-          "importance": ""
+          "importance": "",
+          "sources": [
+            {
+              "url": "https://mfn.se/a/synact-pharma/sten-sorensen-avgar-fran-synact-pharmas-styrelse",
+              "title": "Sten Sörensen lämnar SynActs styrelse",
+              "source": "SynAct Pharma",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lRkM1WEdYZFRuRmpyT3g0a1lQZkw4QUJ3R3JpZkpUYVZSODV3enBjWUhYZzR6UFRxNXY0cnBGYUxFTjl3NlpGSGduQnREaDR3eVc0a3VQWkk2aU9jWk14a3RCMzhSVzNwYUx1RUdRazhRaHI3S3ZNeTNHSVlYdw?oc=5",
+              "title": "Sten Sörensen lämnar SynAct Pharmas styrelse",
+              "source": "Biostock",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "sten sörensen avgår från synact pharmas styrelse",
+            "sten sörensen lämnar synact pharmas styrelse",
+            "sten sörensen lämnar synacts styrelse",
+            "sten sörensen resign from board of directors of"
+          ]
         },
         {
           "date": "2026-11-16",
-          "title": "SynActs vd köper 20 313 aktier",
-          "category": "Övrigt",
-          "summary": "Jeppe Øvlesen förvärvade aktierna på Nasdaq Stockholm.",
-          "source": "SynAct Pharma",
+          "title": "SynAct Pharmas VD har förvärvat aktier i bolaget",
+          "category": "Bolagsledning och styrelse",
+          "summary": "",
+          "source": "MFN · bolagets pressmeddelande",
           "url": "https://mfn.se/a/synact-pharma/synact-pharmas-vd-har-forvarvat-aktier-i-bolaget",
-          "verified": true,
-          "origin": "källgranskad",
-          "source_note": "Manuellt källgranskad post",
-          "details": "",
-          "editorial_verified": true,
-          "key_facts": [],
-          "importance": ""
+          "verified": false,
+          "origin": "bolagsflöde",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "published_at": "2026-11-16 16:25:00",
+          "match_titles": [
+            "synact pharma ceo has acquired shares in the company",
+            "synact pharmas vd har förvärvat aktier i bolaget",
+            "synacts vd köper 20 313 aktier"
+          ],
+          "sources": [
+            {
+              "url": "https://mfn.se/a/synact-pharma/synact-pharmas-vd-har-forvarvat-aktier-i-bolaget",
+              "title": "SynAct Pharmas VD har förvärvat aktier i bolaget",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
+            }
+          ]
         }
       ],
       "updates": [
@@ -2204,11 +2228,11 @@
       "start": "2026-11-09",
       "end": "2026-11-15",
       "generated_at": "2026-11-16T11:38:27+01:00",
-      "intro": "Veckans tydligaste källanknutna besked: SynAct: amerikanskt patentbesked för resomelagon-tablett.",
+      "intro": "Veckans tydligaste källanknutna besked: SynAct får amerikanskt patentbesked för resomelagontabletten.",
       "events": [
         {
           "date": "2026-11-13",
-          "title": "SynAct: amerikanskt patentbesked för resomelagon-tablett",
+          "title": "SynAct får amerikanskt patentbesked för resomelagontabletten",
           "category": "Regulatoriskt och patent",
           "summary": "USPTO har godkänt patentansökan 18/065,702 för resomelagons snabbfrisättande tablettformulering inför utfärdande. Formellt patent väntas efter avgift.",
           "source": "Dokumenterad milstolpe",
@@ -2223,8 +2247,34 @@
             "Avser: snabbfrisättande oral resomelagon-tablett",
             "Status: Notice of Allowance, 13 november 2026"
           ],
-          "additional_source_url": "https://www.synactpharma.com/en/synact-pharma-announces-notice-of-allowance-of-a-us-patent-covering-the-resomelagon-tablet/",
-          "editorial_verified": true
+          "editorial_verified": true,
+          "sources": [
+            {
+              "url": "https://www.synactpharma.com/sv/synact-pharma-meddelar-notice-of-allowance-for-ett-amerikanskt-patent-som-omfattar-resomelagon-tabletten/",
+              "title": "SynAct: amerikanskt patentbesked för resomelagon-tablett",
+              "source": "Dokumenterad milstolpe",
+              "language": "sv"
+            },
+            {
+              "url": "https://www.mfn.se/a/synact-pharma/synact-pharma-announces-notice-of-allowance-of-a-us-patent-covering-the-resomelagon-tablet",
+              "title": "USA: patentansökan för resomelagons tablettformulering har godkänts för utfärdande",
+              "source": "SynAct / MFN",
+              "language": "sv"
+            },
+            {
+              "url": "https://mfn.se/a/synact-pharma/synact-pharma-meddelar-notice-of-allowance-for-ett-amerikanskt-patent-som-omfattar-resomelagon-tabletten",
+              "title": "SynAct Pharma meddelar Notice of Allowance för ett amerikanskt patent som omfattar resomelagon-tabletten",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "synact amerikanskt patentbesked för resomelagon tablett",
+            "synact får amerikanskt patentbesked för resomelagontabletten",
+            "synact pharma announces notice of allowance of a us patent covering the resomelagon tablet",
+            "synact pharma meddelar notice of allowance för ett amerikanskt patent som omfattar resomelagon tabletten",
+            "usa patentansökan för resomelagons tablettformulering har godkänts för utfärdande"
+          ]
         }
       ],
       "updates": [],
@@ -2885,7 +2935,7 @@
       "start": "2026-11-02",
       "end": "2026-11-08",
       "generated_at": "2026-11-16T11:10:42+01:00",
-      "intro": "Veckans viktigaste besked: SynAct Q3: 42,4 Mkr kassa och finansiering in i Q4 2027.",
+      "intro": "Veckans tydligaste källanknutna besked: RESOVIR-2: första delen fullrekryterad.",
       "events": [
         {
           "date": "2026-11-04",
@@ -2904,27 +2954,18 @@
             "Pharma Outsourcing: 2 december, Stockholm",
             "Mads Bjerregaard presenterar kl. 11.55"
           ],
-          "editorial_verified": true
-        },
-        {
-          "date": "2026-11-03",
-          "title": "SynAct Q3: 42,4 Mkr kassa och finansiering in i Q4 2027",
-          "category": "Emission och finansiering",
-          "summary": "SynAct redovisade cirka 42,4 Mkr i kassan per 30 september och bedömer finansiering in i Q4 2027. Det finns ett konvertibelt Fenja-lån.",
-          "source": "Dokumenterad milstolpe",
-          "url": "https://www.synactpharma.com/en/synact-pharma-publishes-q3-2026-interim-results/",
-          "verified": true,
-          "origin": "milstolpe",
-          "source_note": "Manuellt källgranskad post",
-          "details": "Ledningen lyfter kliniskt arbete inom RA och dengue, partnerdiskussioner och planering inför fas III. Finansieringshorisonten påverkas av villkoren i Fenja-faciliteten, där högst 100 Mkr omfattas av avtalet och 50 Mkr hade dragits initialt.",
-          "importance": "Bolagets finansieringsprognos är inte ett löfte om att inga ytterligare lån eller emissioner behövs.",
-          "key_facts": [
-            "Kassa 30 september: 42,4 Mkr",
-            "Finansieringsprognos: in i Q4 2027",
-            "Fenja initialt draget: 50 Mkr"
-          ],
           "editorial_verified": true,
-          "additional_source_url": "https://www.synactpharma.com/sv/synact-pharma-publicerar-delarsrapport-for-tredje-kvartalet-2026/"
+          "sources": [
+            {
+              "url": "https://www.synactpharma.com/sv/synact-pharma-meddelar-att-bolaget-kommer-att-delta-och-presentera-vid-kommande-investerarkonferenser/",
+              "title": "SynAct: partnering i Köln 9–11 nov och Stockholm 2 dec",
+              "source": "SynAct Pharma",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "synact partnering i köln 9 11 nov och stockholm 2 dec"
+          ]
         },
         {
           "date": "2026-11-03",
@@ -2943,51 +2984,65 @@
             "Del 1: fullrekryterad per 3 november",
             "Del 2: planerad under 2027"
           ],
-          "editorial_verified": true
-        },
-        {
-          "date": "2026-11-03",
-          "title": "SynAct: fas III-design diskuteras med FDA",
-          "category": "Studie och resultat",
-          "summary": "SynAct förbereder Type C-dialog med FDA om RA-fas III, inklusive patienturval, effektmått och kompletterande toxikologiska underlag.",
-          "source": "Biostock",
-          "url": "https://www.synactpharma.com/en/synact-pharma-publishes-q3-2026-interim-results/",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "Den kliniska planeringen bygger på analyser från tidigare RA-studier. Nästa steg är regulatorisk diskussion om hur en bekräftande fas III-studie kan utformas. Kostnad och startdatum kan påverkas av myndighetens återkoppling.",
-          "importance": "Ett slutligt studiedesignbeslut är viktigt inför partnerförhandlingar och kapitalanskaffning.",
-          "key_facts": [
-            "Kliniskt program: RA, resomelagon",
-            "Planerat regulatoriskt steg: FDA Type C",
-            "Studiestadium: förberedelser för bekräftande fas III"
-          ],
           "editorial_verified": true,
-          "additional_source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFZaSjJzeWJfak1OcU9vQWtFTFNmVXJNMzZCV3FOeHN4anh5UzdMUEx2aVNQYkczNVZwb0ZnWUFYNzctbzlwbDh1X29uYk1SMUdlMEpQbkhhaDZvVkhlQWRhSmdfbnpMbDMwdzJlUmphOVMxcGNMTlRKOFowY3RhdW1qdG5sdw?oc=5"
+          "sources": [
+            {
+              "url": "https://www.synactpharma.com/sv/investerare/ord-fran-var-vd/",
+              "title": "RESOVIR-2: första delen fullrekryterad",
+              "source": "Dokumenterad milstolpe",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "resovir 2 första delen fullrekryterad"
+          ]
         },
         {
           "date": "2026-11-03",
-          "title": "SynAct Q3: kassan 42,4 Mkr, finansiering in i Q4 2027",
+          "title": "SynAct publicerar delårsrapport för tredje kvartalet",
           "category": "Rapport och ekonomi",
-          "summary": "I Q3-rapporten uppgick kassan till cirka 42,4 Mkr den 30 september. Bolaget bedömer att tillgänglig finansiering räcker in i Q4 2027.",
-          "source": "SynAct Pharma",
-          "url": "https://www.synactpharma.com/en/synact-pharma-publishes-q3-2026-interim-results/",
+          "summary": "",
+          "source": "MFN · bolagets pressmeddelande",
+          "url": "https://mfn.se/a/synact-pharma/synact-pharma-publicerar-delarsrapport-for-tredje-kvartalet-2026",
           "verified": false,
-          "origin": "rubrik",
+          "origin": "bolagsflöde",
           "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "Rapporten omfattar programmen inom RA och dengue, arbetet med en bekräftande fas III-design och fortsatta partnerdiskussioner. Fenja-krediten omfattar högst 100 Mkr, men eventuellt ytterligare uttag är villkorat.",
-          "importance": "Låneförfallet under 2027 och eventuell finansiering av fas III behöver vägas mot bolagets kassabedömning.",
-          "key_facts": [
-            "Rapporterad kassa: 42,4 Mkr",
-            "Bedömd finansieringshorisont: in i Q4 2027",
-            "Initialt Fenja-lån: 50 Mkr"
+          "published_at": "2026-11-03 07:30:00",
+          "match_titles": [
+            "synact fas iii design diskuteras med fda",
+            "synact pharma publicerar delårsrapport för tredje kvartalet 2026",
+            "synact pharma publishes q3 2026 interim results",
+            "synact publicerar delårsrapport för tredje kvartalet",
+            "synact q3 42 4 mkr kassa och finansiering in i q4 2027",
+            "synact q3 kassan 42 4 mkr finansiering in i q4 2027",
+            "synact skärper sina fas iii planer för resomelagon"
           ],
-          "editorial_verified": true,
-          "additional_source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFllOHBWSWhvc1Q4bXNWWEdqRTJzTE5qclBxajNJZWlrM3djMDZ4bzk5cWNCQUtNcG5NRHNPRUZMRTVkWjRBR2JHWTl0eDNDYXpHWGowRWJBVm5xOWt1MkNLb3htMHoxMFpJUmlKd3Z6OEJ2UTlfX2dleEJMYS14Z21XTXZ3LXhTY3F3SkFTaWVSYkQ1dVNUbUlNekEwUQ?oc=5"
+          "sources": [
+            {
+              "url": "https://mfn.se/a/synact-pharma/synact-pharma-publicerar-delarsrapport-for-tredje-kvartalet-2026",
+              "title": "SynAct Pharma publicerar delårsrapport för tredje kvartalet 2026",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFZaSjJzeWJfak1OcU9vQWtFTFNmVXJNMzZCV3FOeHN4anh5UzdMUEx2aVNQYkczNVZwb0ZnWUFYNzctbzlwbDh1X29uYk1SMUdlMEpQbkhhaDZvVkhlQWRhSmdfbnpMbDMwdzJlUmphOVMxcGNMTlRKOFowY3RhdW1qdG5sdw?oc=5",
+              "title": "SynAct skärper sina fas III-planer för resomelagon",
+              "source": "Biostock",
+              "language": "sv"
+            },
+            {
+              "url": "https://www.synactpharma.com/sv/synact-pharma-publicerar-delarsrapport-for-tredje-kvartalet-2026/",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFllOHBWSWhvc1Q4bXNWWEdqRTJzTE5qclBxajNJZWlrM3djMDZ4bzk5cWNCQUtNcG5NRHNPRUZMRTVkWjRBR2JHWTl0eDNDYXpHWGowRWJBVm5xOWt1MkNLb3htMHoxMFpJUmlKd3Z6OEJ2UTlfX2dleEJMYS14Z21XTXZ3LXhTY3F3SkFTaWVSYkQ1dVNUbUlNekEwUQ?oc=5",
+              "language": ""
+            }
+          ]
         },
         {
           "date": "2026-11-03",
-          "title": "BioVal presenterar riskjusterat portföljvärde 2,90 miljarder kr",
+          "title": "BioVal börjar bevaka SynAct",
           "category": "Analys och marknad",
           "summary": "BioVal/BioStock Analytics startar betald bevakning. De tre projekten i modellen värderas tillsammans till cirka 2,90 miljarder kr enligt riskjusterat nuvärde.",
           "source": "Dokumenterad milstolpe",
@@ -3002,27 +3057,34 @@
             "RA-projektets modellvärde: cirka 2,7 miljarder kr",
             "Källa: BioVal/BioStock Analytics, uppdragsanalys"
           ],
-          "editorial_verified": true
-        },
-        {
-          "date": "2026-11-03",
-          "title": "BioVal börjar bevaka SynAct – modellvärde omkring 2,90 miljarder kr",
-          "category": "Analys och marknad",
-          "summary": "BioVal BioStock Analytics inleder uppdragsanalys; riskjusterat nuvärde för tre tillgångar uppskattas till cirka 2,90 miljarder kronor.",
-          "source": "SynAct Pharma",
-          "url": "https://www.synactpharma.com/sv/synact-pharma-meddelar-att-bioval-biostock-analytics-inleder-analysbevakning-av-bolaget/",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "Den största modellerade tillgången är RA-programmet, som i en separat sammanfattning värderas till omkring 2,7 miljarder kronor. Värderingen bygger på scenarier för marknad, sannolikhet för godkännande och utvecklingskostnader.",
-          "importance": "Uppdragsanalysen är ett analytiskt scenario och inte ett kontant partnerbud.",
-          "key_facts": [
-            "Riskjusterad modellportfölj: cirka 2,90 miljarder kr",
-            "RA-program: cirka 2,7 miljarder kr",
-            "Typ: betald analytikerbevakning"
-          ],
           "editorial_verified": true,
-          "additional_source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2k2aVdpSHJUTHAtMlExc1dfaHR6b19yOFlVZUpUbDhTNUQ2S1lqYnBIbTNfMUNtb0ZYY084YzJhQUpuMUM2czB2SS16emRqb0IxZVZ2aEFxZGd5eGFJbFVuTzhKVEFwWkhUSWxySWl1dlhzWTBVcktnc3ZTUU5SckVGWkRQVmpjOW5xVFA5RlBQYUZWOFczYlVSWDJQQ2NxNDB0UVFmM3pVa2Z2UEN3X2RGdHYxa2Noem5ITg?oc=5"
+          "sources": [
+            {
+              "url": "https://www.synactpharma.com/sv/synact-pharma-meddelar-att-bioval-biostock-analytics-inleder-analysbevakning-av-bolaget/",
+              "title": "BioVal presenterar riskjusterat portföljvärde 2,90 miljarder kr",
+              "source": "Dokumenterad milstolpe",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2k2aVdpSHJUTHAtMlExc1dfaHR6b19yOFlVZUpUbDhTNUQ2S1lqYnBIbTNfMUNtb0ZYY084YzJhQUpuMUM2czB2SS16emRqb0IxZVZ2aEFxZGd5eGFJbFVuTzhKVEFwWkhUSWxySWl1dlhzWTBVcktnc3ZTUU5SckVGWkRQVmpjOW5xVFA5RlBQYUZWOFczYlVSWDJQQ2NxNDB0UVFmM3pVa2Z2UEN3X2RGdHYxa2Noem5ITg?oc=5",
+              "language": ""
+            },
+            {
+              "url": "https://mfn.se/a/synact-pharma/synact-pharma-meddelar-att-bioval-biostock-analytics-inleder-analysbevakning-av-bolaget",
+              "title": "SynAct Pharma meddelar att BioVal BioStock Analytics inleder analysbevakning av bolaget",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "bioval analysis synact s ra project valued at sek 2 7b",
+            "bioval börjar bevaka synact",
+            "bioval börjar bevaka synact modellvärde omkring 2 90 miljarder kr",
+            "bioval presenterar riskjusterat portföljvärde 2 90 miljarder kr",
+            "bioval värderar tre resomelagontillgångar till sammanlagt 2 9 miljarder kronor",
+            "synact pharma announces initiation of coverage by bioval biostock analytics",
+            "synact pharma meddelar att bioval biostock analytics inleder analysbevakning av bolaget"
+          ]
         }
       ],
       "updates": [],

@@ -2,6 +2,7 @@
 import datetime as dt
 import json
 
+from news_groups import group_with_sources
 from update_weekly_news import CONFIG, DATA, ISSUER, LOCAL_TZ, issuer_press_events, rss_events
 
 SLUG = {"cereno": "cereno-scientific", "isofol": "isofol-medical", "synact": "synact-pharma"}[ISSUER]
@@ -18,21 +19,12 @@ def main():
     headlines = [item for item in headlines if any(a in item["title"].casefold() for a in aliases)]
     if not releases and not headlines:
         raise RuntimeError("Ingen källa gav aktuella rubriker. Föregående nyhetsfil bevaras.")
-    items = {item["url"]: item for item in previous["items"]}
-    for item in releases + headlines:
-        if item["url"] not in items:
-            items[item["url"]] = {key: item[key] for key in ("title", "url", "source", "date")}
-        if item.get("published_at"):
-            items[item["url"]]["published_at"] = item["published_at"]
-    ordered = sorted(items.values(), key=lambda i: (i["date"], i.get("published_at", ""), bool(i.get("verified"))), reverse=True)
+    archive = json.loads((DATA / "weekly_news.json").read_text(encoding="utf-8"))
+    archived_events = [e for week in archive["weeks"] for e in week.get("events", [])]
+    ordered = group_with_sources(previous["items"] + releases + headlines, archived_events)
     visible = []
-    seen_titles = set()
     auto_count = 0
     for item in ordered:
-        headline = (item["date"], item["title"].casefold(), item["source"].casefold())
-        if headline in seen_titles:
-            continue
-        seen_titles.add(headline)
         if not item.get("verified"):
             if auto_count >= 24:
                 continue

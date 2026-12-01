@@ -54,10 +54,7 @@
   relevance.replaceChildren();relevance.hidden=!it.importance;
   if(it.importance){relevance.append(make('strong','','Varför det spelar roll'),make('p','',it.importance));}
   const links=document.getElementById('weekly-event-links');links.replaceChildren();
-  addLink(links,it.url,'Läs originalkällan ↗');
-  if(it.additional_source_url&&it.additional_source_url!==it.url){
-   addLink(links,it.additional_source_url,'Se ytterligare publicering ↗');
-  }
+  newsSourceLinks(links,it);
   popup.hidden=false;document.body.classList.add('weekly-dialog-open');closeButton.focus();
  }
  function items(parent,records){
