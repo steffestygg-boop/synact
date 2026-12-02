@@ -81,7 +81,7 @@
     "anchor_reference_cases": "Sju utvalda verkliga emissioner visar varför kapital kan sökas långt innan kassans slut, men de är inte ett representativt frekvensurval.",
     "fenja_capacity_penalty_weight": 0,
     "fenja_capacity_formula": "Fullt utnyttjad ram: 100 − 100 = 0 Mkr kvar. Ingen kursbaserad kapacitetsberäkning eller kapacitetsbestraffning används.",
-    "fenja_factor_policy": "Tidigare kursbaserat tillgänglighetspåslag borttaget efter verifierat fullt uttag 18 november 2026. Kapacitetsfaktor 1,0. Kreditberoendefaktor 1,05 behålls; ränta, förfall och konvertering visas separat utan nya multiplikatorer. Ingen ny finansieringshorisont har antagits.",
+    "fenja_factor_policy": "Tidigare kursbaserat tillgänglighetspåslag borttaget efter bolagets besked den 18 november 2026 om att hela ramen påkallats. Kapacitetsfaktor 1,0. Kreditberoendefaktor 1,05 behålls; ränta, förfall och konvertering visas separat utan nya multiplikatorer. Ingen ny finansieringshorisont har antagits.",
     "partner_dd_multiplier": 1.08,
     "partner_dd_methodology": "Subjektivt försiktighetspåslag för risken att en global partner avvaktar mer klinisk/regulatorisk/kommersiell DD innan avtal. Inte en statistisk sannolikhet för misslyckad affär eller en verifierad köparbedömning. Förändra bara efter manuell källgranskning och undvik dubbelräkning av kostnads- och tidsfaktorer. De fem sell-side M&A-processfrågorna är kvalitativa kontrollpunkter; ingen extra numerisk faktor utan verifierad bolagsinformation.",
     "partner_dd_review_date": "2026-11-17"

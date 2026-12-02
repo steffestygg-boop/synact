@@ -320,7 +320,7 @@ def main() -> None:
                  i.get("date", "") > cutoff.isoformat() and i["signal"] == "emission"]
     latest_info = [
       "Senast verifierad Q3 2026: 42,4 miljoner kr i kassa 30 september, kvartalets operativa kassaflöde −18,7 miljoner kr.",
-      "Kassabrygga: 42,364 + 50 = 92,364 Mkr pro forma före förbrukning sedan 30 september och eventuella kostnader. Första Fenja-uttaget ingår redan i Q3-kassan; nettolikvid och betalningsdag för andra uttaget är inte verifierade.",
+      "Kassabrygga vid full utbetalning av andra Fenja-tranchen: 42,364 + 50 = 92,364 Mkr pro forma före förbrukning sedan 30 september och eventuella kostnader. Första Fenja-uttaget ingår redan i Q3-kassan. Nettolikvid och betalningsdag för andra tranchen är obekräftade.",
       "Fenja: andra tranchen på 50 Mkr påkallad 18 november 2026. Totalt 100 Mkr utnyttjat och 0 Mkr kvar; beskedet anger inte dagsaktuell kassa eller en ny finansieringshorisont.",
       "Bolagets prognos från 3 november 2026 är finansiering in i Q4 2027. Närhet till det riktmärket räknas om varje vecka.",
       "Det tidigare kursbaserade kapacitetspåslaget är borttaget (faktor 1,0). Minsta årsränta på 100 Mkr är 10 Mkr. Förfall 31 december 2027.",
