@@ -87,7 +87,7 @@ Den tidigare kalkylen från 15 november har ersatts. Julibeskedet anger ett tak 
 
 Kapacitetsfaktorn är neutral (1,0); det tidigare kursbaserade riskpåslaget har tagits bort. Kreditberoende, fas III-behov, partner-DD och tidsfaktor finns kvar. Kassa 42,364 Mkr gäller 30 september och finansieringsprognosen in i Q4 2027 är från 3 november.
 
-**Kassabrygga:** `cash_bridge_metrics` summerar rapporterad Q3-kassa 42,364 Mkr och andra tranchens 50 Mkr brutto till **92,364 Mkr pro forma**. Beloppet är före förbrukning sedan balansdagen och eventuella kostnader; det är inte rapporterad dagskassa. Nettolikvid och betalningsdag är inte verifierade. Första uttaget ingår redan i Q3-kassan och läggs inte till igen. Ett nytt rapportdatum på eller efter andra uttaget gör att det inte heller läggs till igen. Veckoskriptet sparar bryggan i `financing.json`; båda kassavyerna och ∑-förklaringen använder den. Riskprocent och finansieringshorisont förlängs inte automatiskt.
+**Kassabrygga:** `cash_bridge_metrics` visar 42,364 Mkr rapporterad Q3-kassa och räknar bara den andra Fenja-tranchen på 50 Mkr som ett tillskott efter balansdagen. Uppskattningen för den 2 december drar av 63 dagar av Q3:s operativa kassautflöde per dag och visar två scenarier med eller utan den förväntade skatteåterbäringen på 7,966 Mkr. Båda förutsätter betalning av hela Fenja-tranchens bruttobelopp. Datumet ligger fast när automatiken körs igen. Beloppen visas i kassavyerna och beräkningen finns i ∑-förklaringen. Bolagets finansieringsprognos och emissionsrisk bedöms separat.
 
 ## Klickbara finansiella beräkningar
 

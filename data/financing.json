@@ -21,6 +21,16 @@
     "reported_cash_msek": 42.364,
     "additional_fenja_gross_msek": 50.0,
     "pro_forma_cash_msek": 92.364,
+    "cash_estimate": {
+      "as_of_date": "2026-12-02",
+      "elapsed_days": 63,
+      "quarter_days": 92,
+      "estimated_operating_outflow_msek": 12.815,
+      "expected_tax_credit_msek": 7.966,
+      "without_tax_credit_msek": 79.549,
+      "with_tax_credit_msek": 87.515,
+      "tax_credit_source": "https://storage.mfn.se/653054d2-93b6-4a77-bbae-f1764f043480/synact-pharma-q3-2026-delarsrapport.pdf#page=28"
+    },
     "is_reported_cash": false,
     "post_report_cash_flow_msek": null,
     "second_draw_net_msek": null,

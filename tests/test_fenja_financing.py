@@ -50,6 +50,20 @@ class FenjaFacilityRiskTests(unittest.TestCase):
             after = cash_bridge_metrics(company, dt.date(2027, 1, 1))
             self.assertEqual(after["additional_fenja_gross_msek"], 0)
             self.assertEqual(after["pro_forma_cash_msek"], 73.0)
+            self.assertIsNone(after["cash_estimate"])
+
+    def test_december_cash_estimate_stays_dated_and_distinguishes_tax_scenarios(self):
+        company = self.model["company"]
+        before = cash_bridge_metrics(company, dt.date(2026, 12, 1))
+        self.assertIsNone(before["cash_estimate"])
+        on_date = cash_bridge_metrics(company, dt.date(2026, 12, 2))["cash_estimate"]
+        later = cash_bridge_metrics(company, dt.date(2027, 1, 1))["cash_estimate"]
+        self.assertEqual(on_date, later)
+        self.assertEqual(on_date["elapsed_days"], 63)
+        self.assertEqual(on_date["quarter_days"], 92)
+        self.assertAlmostEqual(on_date["estimated_operating_outflow_msek"], 12.815, places=3)
+        self.assertEqual(round(on_date["without_tax_credit_msek"]), 80)
+        self.assertEqual(round(on_date["with_tax_credit_msek"]), 88)
 
     def test_price_changes_cannot_reopen_exhausted_facility(self):
         for price in (1, 5, 20, 100):

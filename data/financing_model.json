@@ -8,6 +8,13 @@
     "cash_msek": 42.364,
     "operating_cashflow_q3_msek": -18.714,
     "operating_cashflow_9months_msek": -86.206,
+    "cash_estimate": {
+      "as_of_date": "2026-12-02",
+      "base_report_date": "2026-09-30",
+      "quarter_start_date": "2026-07-01",
+      "expected_tax_credit_msek": 7.966,
+      "tax_credit_source": "https://storage.mfn.se/653054d2-93b6-4a77-bbae-f1764f043480/synact-pharma-q3-2026-delarsrapport.pdf#page=28"
+    },
     "cash_runway_proxy": "2027-10-01",
     "runway_guidance": "Bolaget bedömer att finansieringen räcker in i fjärde kvartalet 2027. Modellen använder 1 oktober 2027 som konservativt riktmärke, inte som en säker sista dag.",
     "q3_url": "https://www.synactpharma.com/en/synact-pharma-publishes-q3-2026-interim-results/",

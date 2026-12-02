@@ -53,19 +53,41 @@ def load_json(path: pathlib.Path) -> dict:
     return {}
 
 def cash_bridge_metrics(company: dict, as_of: dt.date) -> dict:
-    """Add only the post-report draw, without inventing a current cash balance."""
+    """Keep the reported balance separate from the dated cash scenarios."""
     report_date = dt.date.fromisoformat(company["report_date"])
     facility = company["fenja"]
     draw_date = dt.date.fromisoformat(facility["second_draw_date"])
     additional = (float(facility["second_draw_gross_msek"])
                   if report_date < draw_date <= as_of else 0.0)
     reported = float(company["cash_msek"])
+    pro_forma = reported + additional
+    estimate = None
+    assumptions = company.get("cash_estimate")
+    if assumptions and company["report_date"] == assumptions["base_report_date"]:
+        estimate_date = dt.date.fromisoformat(assumptions["as_of_date"])
+        if draw_date <= estimate_date <= as_of:
+            elapsed_days = (estimate_date - report_date).days
+            quarter_start = dt.date.fromisoformat(assumptions["quarter_start_date"])
+            quarter_days = (report_date - quarter_start).days + 1
+            outflow = abs(float(company["operating_cashflow_q3_msek"])) * elapsed_days / quarter_days
+            tax_credit = float(assumptions["expected_tax_credit_msek"])
+            estimate = {
+                "as_of_date": estimate_date.isoformat(),
+                "elapsed_days": elapsed_days,
+                "quarter_days": quarter_days,
+                "estimated_operating_outflow_msek": round(outflow, 3),
+                "expected_tax_credit_msek": tax_credit,
+                "without_tax_credit_msek": round(pro_forma - outflow, 3),
+                "with_tax_credit_msek": round(pro_forma - outflow + tax_credit, 3),
+                "tax_credit_source": assumptions["tax_credit_source"],
+            }
     return {
         "as_of_date": as_of.isoformat(),
         "report_date": report_date.isoformat(),
         "reported_cash_msek": reported,
         "additional_fenja_gross_msek": additional,
-        "pro_forma_cash_msek": round(reported + additional, 3),
+        "pro_forma_cash_msek": round(pro_forma, 3),
+        "cash_estimate": estimate,
         "is_reported_cash": False,
         "post_report_cash_flow_msek": None,
         "second_draw_net_msek": None,
