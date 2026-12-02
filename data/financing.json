@@ -108,6 +108,15 @@
       "signal": "övrigt"
     },
     {
+      "title": "Immunovias nyemission: Ny flagga och två upplysningar - Affärsvärlden",
+      "date": "2026-11-17",
+      "source": "Affärsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWRZNGowLWcyRzU3U2dXaEEwcF9WVkJOQ3dlUnVJeWcxTzhNdUFZenl4M2JMR1U4TWV0dU96RktBOWVCVlkyQ0ZDNGg1eWZwMUd3cjQ3V00yT191U0hzcEdVVDdoWUw0azRoU3gtUlUxa3BfdEptb1EwTnQ3eW5sX3VJNkJWNEtOc0Zfd1RWUlZZQXc?oc=5",
+      "category": "jämförelsebolag",
+      "official": false,
+      "signal": "emission"
+    },
+    {
       "title": "SynAct Pharmas VD har förvärvat aktier i bolaget - SynAct Pharma",
       "date": "2026-11-16",
       "source": "SynAct Pharma",
@@ -196,15 +205,6 @@
       "category": "omvärld",
       "official": false,
       "signal": "kliniskt / regulatoriskt"
-    },
-    {
-      "title": "BioVal™ analysis: SynAct's RA project valued at SEK 2.7B - Biostock",
-      "date": "2026-11-03",
-      "source": "Biostock",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMjdoM1llcFVFcm1LRDA3NXBLRjAwSEkyXzgtZzlUQWJ2M0JJZTJtSWRvY2VGXzNXYjcwLXpIem1XQ09rN3FhaldoWmExQVhpcW9pa2FnRGZzUFJKTW5qblgxZ055dTgtNU02QlJ6ck9WNUFN?oc=5",
-      "category": "omvärld",
-      "official": false,
-      "signal": "övrigt"
     }
   ],
   "review_needed": [
@@ -293,6 +293,6 @@
       "category": "new_debt"
     }
   ],
-  "alerts_checked_at": "2026-12-02T11:56:52+01:00",
+  "alerts_checked_at": "2026-12-02T13:45:20+01:00",
   "alerts_source_status": "flöden kontrollerade, inte heltäckande"
 }
