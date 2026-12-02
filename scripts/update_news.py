@@ -3,7 +3,7 @@ import datetime as dt
 import json
 
 from news_groups import group_with_sources
-from update_weekly_news import CONFIG, DATA, ISSUER, LOCAL_TZ, issuer_press_events, rss_events
+from update_weekly_news import CONFIG, DATA, ISSUER, LOCAL_TZ, issuer_press_events, pending_news_reviews, rss_events
 
 SLUG = {"cereno": "cereno-scientific", "isofol": "isofol-medical", "synact": "synact-pharma"}[ISSUER]
 
@@ -33,6 +33,7 @@ def main():
     payload = dict(updated_at=dt.datetime.now(LOCAL_TZ).isoformat(timespec="seconds"),
                    feed="Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
                    items=visible, source_errors=issuer_errors + rss_errors)
+    payload["pending_reviews"] = pending_news_reviews(releases, previous.get("pending_reviews", []))
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 

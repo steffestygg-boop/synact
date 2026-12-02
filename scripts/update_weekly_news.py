@@ -21,7 +21,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
-from news_groups import group_news, group_with_sources, headline, language, links
+from news_groups import group_news, group_with_sources, headline, language, links, link_key
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -584,6 +584,22 @@ def regroup_archive(weeks):
         week["intro"] = intro_text(week["events"], week.get("updates", []))
 
 
+def pending_news_reviews(events, previous=()):
+    """Track later issuer releases until their effects on the page are reviewed."""
+    state = read_json(DATA / "news_review.json", {})
+    reviewed = {link_key(url) for url in state.get("reviewed_urls", [])}
+    pending = {}
+    for item in [*previous, *events]:
+        if item.get("origin") != "bolagsflöde" or item["date"] <= state.get("reviewed_through", ""):
+            continue
+        key = link_key(item["url"])
+        if key not in reviewed:
+            pending[key] = {field: item[field] for field in ("date", "title", "url", "origin")}
+    if pending:
+        print(f"::warning::{len(pending)} bolagsbesked väntar på kontroll av berörda avsnitt")
+    return sorted(pending.values(), key=lambda item: item["date"], reverse=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--scheduled", action="store_true", help="Run from a scheduled or manual GitHub workflow")
@@ -617,6 +633,7 @@ def main():
     current = snapshot_financing(model, finance)
     count = max(1, min(3, args.backfill or (2 if not editions else 1)))
     # Generate the older week first so snapshots/archives remain chronological.
+    releases_for_review = []
     for offset in range(count-1, -1, -1):
         sunday = target - dt.timedelta(days=7*offset)
         begin, end, week_id, week_num = bounds(sunday)
@@ -624,6 +641,7 @@ def main():
             begin = local_now - dt.timedelta(days=local_now.weekday())
             end = local_now
         headlines, omitted, errors = collect_local(begin, end, CONFIG[ISSUER], finance) if args.offline else collect_events(begin, end, CONFIG[ISSUER], finance)
+        releases_for_review.extend(headlines)
         edition = create_edition(sunday, current, list(known.values()), headlines, errors, omitted)
         if offset == 0:
             edition["start"] = begin.isoformat()
@@ -649,6 +667,10 @@ def main():
         "updated_at": dt.datetime.now(LOCAL_TZ).isoformat(timespec="seconds"),
         "latest_week": weeks[0]["id"] if weeks else None, "weeks": weeks
     }
+    payload["pending_reviews"] = pending_news_reviews(
+        releases_for_review,
+        old_data.get("pending_reviews", []),
+    )
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Weekly digest", ISSUER, "latest", payload["latest_week"],
           "weeks", len(weeks), "events", len(weeks[0]["events"]) if weeks else 0)

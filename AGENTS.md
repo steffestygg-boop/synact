@@ -34,3 +34,8 @@ Gemensamma fel, förbättringar och metoder ska rättas på samtliga sidor där 
 - Kör relevanta befintliga kontroller och lägg till meningsfulla regressionstester när en beräkning eller ett beteende behöver skyddas. Kontrollera att synliga värden och förklaringar överensstämmer med underlaget.
 - Kontrollera att automatiken inte återinför gamla uppgifter. Publicera färdiga ändringar inom användarens uppdrag och verifiera publiceringen.
 - Avsluta med en kort redovisning av resultatet och kontrollen av de andra sidorna. Beskriv eventuella kvarstående hinder eller verifieringsbegränsningar. Påstå inte att något är kontrollerat eller publicerat utan belägg.
+
+
+## Nya bolagsbesked
+
+Nyhetshämtningen flaggar bolagsbesked som väntar på kontroll av sidans uppgifter. När en sida uppdateras, läs originalbeskedet och gå igenom berörda sektioner och följdberäkningar enligt arbetsreglerna ovan. Lägg till den granskade källans URL i `data/news_review.json` i samma ändring som följdändringarna. Att en rubrik finns i nyhetsflödet betyder enbart att den har hämtats.

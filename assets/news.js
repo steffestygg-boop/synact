@@ -43,6 +43,9 @@ function newsSourceLinks(parent, item) {
     }
     host.replaceChildren(fragment);
     status.textContent = 'Senast uppdaterat '+new Date(data.updated_at).toLocaleString('sv-SE')+' · '+data.items.length+' nyheter';
+    if (data.pending_reviews?.length) {
+      status.append(' · '+data.pending_reviews.length+' bolagsbesked väntar på genomgång av sidan.');
+    }
     document.dispatchEvent(new CustomEvent('news-loaded', {detail: data.items}));
   } catch {
     status.textContent = 'Kunde inte hämta det senaste nyhetsflödet.';

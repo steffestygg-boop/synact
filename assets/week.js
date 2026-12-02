@@ -205,7 +205,16 @@
   const latest=weeks[0];
   const rolling={...latest,week:null,start:startDay,end:stockholmDay,events:recent,intro:'Nyheter publicerade under de senaste sju kalenderdagarna.'};
   current.replaceChildren(edition(rolling));
-  status.textContent='Kontrollerat '+stamp(d.updated_at);
+  status.textContent='Nyhetsflödet hämtat '+stamp(d.updated_at);
+  if(d.pending_reviews?.length){
+   const review=make('p','weekly-foot','Nya bolagsbesked väntar på genomgång av vilka uppgifter på sidan som påverkas.');
+   const list=make('ul','');
+   for(const event of d.pending_reviews){
+    const row=make('li','',dateString(event.date)+' · ');
+    addLink(row,event.url,event.title);list.append(row);
+   }
+   review.append(list);current.prepend(review);
+  }
   const months=new Map();
   for(const e of older){const key=e.date.slice(0,7);if(!months.has(key))months.set(key,[]);months.get(key).push(e)}
   history.replaceChildren();
