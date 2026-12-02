@@ -70,7 +70,7 @@ def cash_bridge_metrics(company: dict, as_of: dt.date) -> dict:
         "post_report_cash_flow_msek": None,
         "second_draw_net_msek": None,
         "payment_received_verified": False,
-        "note": ("Rapporterad kassa plus andra tranchens bruttobelopp. "
+        "note": ("Rapporterad kassa plus andra tranchens bruttobelopp, under förutsättning att hela tranchen betalas. "
                  "Före förbrukning sedan balansdagen och eventuella kostnader; "
                  "inte rapporterad dagskassa. Första uttaget ingår redan i Q3-kassan. "
                  "Nettolikvid och betalningsdag är inte verifierade. "
