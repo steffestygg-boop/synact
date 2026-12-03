@@ -29,3 +29,45 @@ class NewsGroupingTests(unittest.TestCase):
         result = group_news(items)
         self.assertEqual(len(result), 1)
         self.assertEqual([x["url"] for x in result[0]["sources"]], [items[0]["url"]])
+
+
+    def test_clipped_rss_translations_join_the_reviewed_weekly_event(self):
+        day = "2026-12-03"
+        release = "https://mfn.se/a/cereno/argentina-epimode"
+        commentary = "https://biostock.se/cerenos-studie-i-argentina/"
+        reviewed = {
+            "date": day, "title": "Cereno får regulatoriskt klartecken för EPIMODE i Argentina",
+            "url": release, "source": "Cereno Scientific", "editorial_verified": True,
+            "summary": "Argentina har godkänt EPIMODE-studien.",
+            "sources": [
+                {"url": release, "source": "Cereno Scientific",
+                 "title": "Cereno Scientific erhåller första regulatoriska godkännandet i Sydamerika – EPIMODE"},
+                {"url": commentary, "source": "BioStock", "title": "Cereno får klartecken för EPIMODE i Argentina"},
+            ],
+            "match_titles": ["cereno scientific secures first regulatory approval in south america advancing epimode"],
+        }
+        rss = [
+            {"date": day, "title": "Cereno Scientific erhåller första regulatoriska godkännandet i S... - MFN",
+             "url": "https://news.google.com/rss/articles/swedish?oc=5", "source": "MFN"},
+            {"date": day, "title": "Cereno Scientific Secures First Regulatory Approval in South Americ… - MFN",
+             "url": "https://news.google.com/rss/articles/english?oc=5", "source": "MFN"},
+        ]
+
+        articles = group_news(rss + [reviewed])
+        self.assertEqual(len(articles), 1)
+        self.assertEqual(articles[0]["title"], reviewed["title"])
+        self.assertEqual(articles[0]["summary"], reviewed["summary"])
+        self.assertCountEqual([ref["url"] for ref in articles[0]["sources"]], [release, commentary])
+        self.assertEqual(group_news(rss + articles), articles)
+
+    def test_ambiguous_clipped_headline_keeps_distinct_events(self):
+        prefix = "Bolaget meddelar att den internationella studien"
+        items = [
+            {"date": "2026-12-02", "title": title, "url": f"https://example.org/article/{index}"}
+            for index, title in enumerate([
+                prefix + " börjar i Sverige",
+                prefix + " har uppnått sitt primära effektmått",
+                prefix + "… - Exempel",
+            ])
+        ]
+        self.assertEqual(len(group_news(items)), 3)

@@ -66,14 +66,37 @@ def headline(title):
     return ' '.join(re.findall(r'\w+', title.casefold()))
 
 
+def headline_forms(item):
+    complete = set(item.get('match_titles', []))
+    truncated = set()
+    for title in [item['title'], *(ref.get('title', '') for ref in links(item))]:
+        clip = re.fullmatch(r'(.*?)(?:\.{3,}|…)(?:\s+[-–—]\s+.+)?\s*', title)
+        if clip:
+            truncated.add(headline(clip[1]))
+        else:
+            complete.add(headline(title))
+    return complete - truncated - {''}, truncated
+
+
 def group_news(items):
+    articles = [(item, date.fromisoformat(item['date']), *headline_forms(item))
+                for item in items]
     groups = []
-    for item in items:
-        day = date.fromisoformat(item['date'])
+    for item, day, complete, truncated in articles:
         urls = {link_key(x['url']) for x in links(item)
                 if len(urlsplit(x['url']).path.strip('/')) > 16}
-        title = headline(item['title'])
-        fingerprints = {title, *item.get('match_titles', [])}
+        fingerprints = set(complete)
+        # RSS can clip a headline mid-word. Require one unambiguous full headline
+        # nearby, including the original titles carried by an edited news card.
+        for prefix in truncated:
+            if len(prefix) < 40:
+                continue
+            candidates = {title for _, other_day, titles, _ in articles
+                          if abs((day - other_day).days) <= 3
+                          for title in titles
+                          if len(title) > len(prefix) and title.startswith(prefix)}
+            if len(candidates) == 1:
+                fingerprints.update(candidates)
         story = next((name for dates, pattern, name in STORIES
                       if re.fullmatch(dates, item['date']) and
                       (item['title'] == name or re.search(pattern, item['title'], re.I))), '')
