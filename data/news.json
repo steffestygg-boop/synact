@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:26:23+01:00",
+  "updated_at": "2026-12-03T11:38:30+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -35,6 +35,7 @@
         "synact pharma draws down the second tranche of the financing facility with fenja capital ii a s and resolves on a directed issue of convertibles to fenja",
         "synact pharma påkallar andra tranchen av fenja capital ii a s finansieringsfacilitet samt beslutar om en riktad emission av konvertibler till fenja",
         "synact pharma utnyttjar resterande 50 miljoner kronor i finansieringsavtal",
+        "synact påkallar resterande 50 mkr från fenja",
         "synact utnyttjar resterande 50 mkr i fenja avtalet"
       ]
     },
@@ -392,6 +393,30 @@
     },
     {
       "date": "2026-09-07",
+      "title": "Ytterligare analys av fas 2b-studien ADVANCE stärker resultaten från fas 2b-studien EXPAND och stödjer utveckling i fas 3 - diskussioner med FDA om studiedesign planeras till Q4 2026",
+      "category": "Studie och resultat",
+      "summary": "",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/a/synact-pharma/ytterligare-analys-av-fas-2b-studien-advance-starker-resultaten-fran-fas-2b-studien-expand-och-stodjer-utveckling-i-fas-3-diskussioner-med-fda-om-studiedesign-planeras-till-q4-2026",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+      "published_at": "2026-09-07 11:00:00",
+      "match_titles": [
+        "further analysis of the phase 2b advance study reinforces phase 2b expand results and supports phase 3 development fda discussions on trial design planned for q4 2026",
+        "ytterligare analys av fas 2b studien advance stärker resultaten från fas 2b studien expand och stödjer utveckling i fas 3 diskussioner med fda om studiedesign planeras till q4 2026"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/a/synact-pharma/ytterligare-analys-av-fas-2b-studien-advance-starker-resultaten-fran-fas-2b-studien-expand-och-stodjer-utveckling-i-fas-3-diskussioner-med-fda-om-studiedesign-planeras-till-q4-2026",
+          "title": "Ytterligare analys av fas 2b-studien ADVANCE stärker resultaten från fas 2b-studien EXPAND och stödjer utveckling i fas 3 - diskussioner med FDA om studiedesign planeras till Q4 2026",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-07",
       "title": "SynAct om fas III-planerna efter nya ADVANCE-data",
       "category": "Studie och resultat",
       "summary": "",
@@ -414,26 +439,24 @@
     },
     {
       "date": "2026-09-07",
-      "title": "Ytterligare analys av fas 2b-studien ADVANCE stärker resultaten från fas 2b-studien EXPAND och stödjer utveckling i fas 3 - diskussioner med FDA om studiedesign planeras till Q4 2026",
-      "category": "Studie och resultat",
+      "title": "Stockholmsbörsen steg 0,2% — Synact rusade - Placera.se",
+      "category": "Övrigt",
       "summary": "",
-      "source": "MFN · bolagets pressmeddelande",
-      "url": "https://mfn.se/a/synact-pharma/ytterligare-analys-av-fas-2b-studien-advance-starker-resultaten-fran-fas-2b-studien-expand-och-stodjer-utveckling-i-fas-3-diskussioner-med-fda-om-studiedesign-planeras-till-q4-2026",
+      "source": "Placera.se",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUNwbzBkaGdObmhSNjlaVVY2WTJVUXJpTml0a3FsX2VwakFNNkxPSktIWkd2QlloTS1BVXBDRlRnMlpzNGREWlEzaTIxRHdMdkpQVklITnYzcUJ5Q0prZEZfQnk0Sm1lS3RyUXBud1lHek9MamZsaW55Mm16YVYySlRmdHlrREhJdFhUaXltLVl3cTJoWV94TUQ4RDM?oc=5",
       "verified": false,
-      "origin": "bolagsflöde",
+      "origin": "rubrik",
       "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-      "published_at": "2026-09-07 11:00:00",
-      "match_titles": [
-        "further analysis of the phase 2b advance study reinforces phase 2b expand results and supports phase 3 development fda discussions on trial design planned for q4 2026",
-        "ytterligare analys av fas 2b studien advance stärker resultaten från fas 2b studien expand och stödjer utveckling i fas 3 diskussioner med fda om studiedesign planeras till q4 2026"
-      ],
       "sources": [
         {
-          "url": "https://mfn.se/a/synact-pharma/ytterligare-analys-av-fas-2b-studien-advance-starker-resultaten-fran-fas-2b-studien-expand-och-stodjer-utveckling-i-fas-3-diskussioner-med-fda-om-studiedesign-planeras-till-q4-2026",
-          "title": "Ytterligare analys av fas 2b-studien ADVANCE stärker resultaten från fas 2b-studien EXPAND och stödjer utveckling i fas 3 - diskussioner med FDA om studiedesign planeras till Q4 2026",
-          "source": "MFN · bolagets pressmeddelande",
-          "language": "sv"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUNwbzBkaGdObmhSNjlaVVY2WTJVUXJpTml0a3FsX2VwakFNNkxPSktIWkd2QlloTS1BVXBDRlRnMlpzNGREWlEzaTIxRHdMdkpQVklITnYzcUJ5Q0prZEZfQnk0Sm1lS3RyUXBud1lHek9MamZsaW55Mm16YVYySlRmdHlrREhJdFhUaXltLVl3cTJoWV94TUQ4RDM?oc=5",
+          "title": "Stockholmsbörsen steg 0,2% — Synact rusade - Placera.se",
+          "source": "Placera.se",
+          "language": ""
         }
+      ],
+      "match_titles": [
+        "stockholmsbörsen steg 0 2 synact rusade placera se"
       ]
     },
     {
@@ -461,8 +484,6 @@
       ]
     }
   ],
-  "source_errors": [
-    "RSS-sökning kunde inte läsas: HTTP Error 503: Service Unavailable"
-  ],
+  "source_errors": [],
   "pending_reviews": []
 }
