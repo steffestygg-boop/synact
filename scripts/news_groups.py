@@ -12,7 +12,7 @@ STORIES = (
     (r'2026-11-12', r'företrädesemission.*400|units för cirka 400', 'Cereno planerar företrädesemission om cirka 400 Mkr'),
     (r'2026-11-13', r'handeln återuppt|handelsstopp hävs|förtydligar handelsstopp|förtydligande kring handelsstopp', 'Cereno förtydligar handelsstoppet'),
     (r'2026-11-18', r'(?:synact|pharma ab).*(?:valberedning|nomination committee)|(?:valberedning|nomination committee).*(?:synact|pharma ab)', 'SynAct utser valberedning inför årsstämman 2027'),
-    (r'2026-11-18', r'fenja|resterande 50 miljoner', 'SynAct utnyttjar resterande 50 Mkr i Fenja-avtalet'),
+    (r'2026-11-18', r'fenja|resterande 50 miljoner', 'SynAct påkallar resterande 50 Mkr från Fenja'),
     (r'2026-11-16', r'sten sörensen.*synact.*styrelse', 'Sten Sörensen lämnar SynActs styrelse'),
     (r'2026-11-13', r'patent.*(?:resomelagon|tablett)|notice of allowance', 'SynAct får amerikanskt patentbesked för resomelagontabletten'),
     (r'2026-11-03', r'bioval', 'BioVal börjar bevaka SynAct'),
