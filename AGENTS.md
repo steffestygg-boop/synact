@@ -38,4 +38,6 @@ Gemensamma fel, förbättringar och metoder ska rättas på samtliga sidor där 
 
 ## Nya bolagsbesked
 
+Vid nyhetssökning eller annan sökning efter nya uppgifter om Isofol, Cereno eller SynAct, kontrollera alltid Stock Analysis (stockanalysis.com) för relevanta transkript från investerarpresentationer, konferenser, webcast och rapportmöten. Sök på bolagsnamn och vid behov på evenemangets namn och datum. Läs relevanta avsnitt och frågestunden när ett transkript finns. Kontrollera betydelsefulla uppgifter mot bolagets originalinspelning, presentation eller pressmeddelande när det går och ange källan och mötesdatumet i analysen.
+
 Nyhetshämtningen flaggar bolagsbesked som väntar på kontroll av sidans uppgifter. När en sida uppdateras, läs originalbeskedet och gå igenom berörda sektioner och följdberäkningar enligt arbetsreglerna ovan. Lägg till den granskade källans URL i `data/news_review.json` i samma ändring som följdändringarna. Att en rubrik finns i nyhetsflödet betyder enbart att den har hämtats.
