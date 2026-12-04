@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:38:30+01:00",
+  "updated_at": "2026-12-04T10:00:16+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -393,6 +393,28 @@
     },
     {
       "date": "2026-09-07",
+      "title": "SynAct om fas III-planerna efter nya ADVANCE-data",
+      "category": "Studie och resultat",
+      "summary": "",
+      "source": "Biostock",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3Bzb1dQVk9rXzNCV1ZDMFp2TmxsNFhPZDZSMDQwWC05VmQzT19RMWwtWGNwQ3REeU5wVVZLSU4ydlpJSEprUnBELUtlbUxtX1MybW1VQkNQdnotTi1PZ0JIc3FSTVRnMmw1VU9vOE5nRnhNUzhnTWszdUJteW5Fc3JDdHg?oc=5",
+      "verified": false,
+      "origin": "rubrik",
+      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3Bzb1dQVk9rXzNCV1ZDMFp2TmxsNFhPZDZSMDQwWC05VmQzT19RMWwtWGNwQ3REeU5wVVZLSU4ydlpJSEprUnBELUtlbUxtX1MybW1VQkNQdnotTi1PZ0JIc3FSTVRnMmw1VU9vOE5nRnhNUzhnTWszdUJteW5Fc3JDdHg?oc=5",
+          "title": "SynAct om fas III-planerna efter nya ADVANCE-data",
+          "source": "Biostock",
+          "language": ""
+        }
+      ],
+      "match_titles": [
+        "synact om fas iii planerna efter nya advance data"
+      ]
+    },
+    {
+      "date": "2026-09-07",
       "title": "Ytterligare analys av fas 2b-studien ADVANCE stärker resultaten från fas 2b-studien EXPAND och stödjer utveckling i fas 3 - diskussioner med FDA om studiedesign planeras till Q4 2026",
       "category": "Studie och resultat",
       "summary": "",
@@ -413,28 +435,6 @@
           "source": "MFN · bolagets pressmeddelande",
           "language": "sv"
         }
-      ]
-    },
-    {
-      "date": "2026-09-07",
-      "title": "SynAct om fas III-planerna efter nya ADVANCE-data",
-      "category": "Studie och resultat",
-      "summary": "",
-      "source": "Biostock",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3Bzb1dQVk9rXzNCV1ZDMFp2TmxsNFhPZDZSMDQwWC05VmQzT19RMWwtWGNwQ3REeU5wVVZLSU4ydlpJSEprUnBELUtlbUxtX1MybW1VQkNQdnotTi1PZ0JIc3FSTVRnMmw1VU9vOE5nRnhNUzhnTWszdUJteW5Fc3JDdHg?oc=5",
-      "verified": false,
-      "origin": "rubrik",
-      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3Bzb1dQVk9rXzNCV1ZDMFp2TmxsNFhPZDZSMDQwWC05VmQzT19RMWwtWGNwQ3REeU5wVVZLSU4ydlpJSEprUnBELUtlbUxtX1MybW1VQkNQdnotTi1PZ0JIc3FSTVRnMmw1VU9vOE5nRnhNUzhnTWszdUJteW5Fc3JDdHg?oc=5",
-          "title": "SynAct om fas III-planerna efter nya ADVANCE-data",
-          "source": "Biostock",
-          "language": ""
-        }
-      ],
-      "match_titles": [
-        "synact om fas iii planerna efter nya advance data"
       ]
     },
     {
