@@ -58,6 +58,7 @@ def refresh(page):
             print("Source unavailable:", url, exc)
             content = ""
         for key in keys:
+            pattern = rf"(<!-- market:{key} -->)(.*?)(<!-- /market:{key} -->)"
             try:
                 date = today
                 if key == "short":
@@ -65,6 +66,12 @@ def refresh(page):
                     if not row:
                         raise ValueError("Register row unavailable")
                     date, value = row.groups()
+                    field = re.search(pattern, page, re.S)
+                    prior = re.search(
+                        r"FI · (?:position|tidigare avläsning) (\d{4}-\d{2}-\d{2})", field[2]
+                    ) if field else None
+                    if prior and date < prior[1]:
+                        raise ValueError(f"Register row predates the displayed information: {date}")
                     value = value.replace(".", ",") + " %"
                     source = "FI · position " + date
                 else:
@@ -80,7 +87,6 @@ def refresh(page):
             except ValueError as exc:
                 print(key, exc)
                 html = None
-            pattern = rf"(<!-- market:{key} -->)(.*?)(<!-- /market:{key} -->)"
             def replace(match):
                 previous = match[2].split('<small class="market-missing">')[0]
                 missing = f'<small class="market-missing">Ny uppgift saknas vid kontroll {today}</small>'
