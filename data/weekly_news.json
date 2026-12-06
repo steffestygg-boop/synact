@@ -3,7 +3,7 @@
   "company": "SynAct Pharma",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-05T10:46:04+01:00",
+  "updated_at": "2026-12-06T09:42:26+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -11,8 +11,8 @@
       "week": 49,
       "year": 2026,
       "start": "2026-11-30",
-      "end": "2026-12-05",
-      "generated_at": "2026-12-05T10:46:04+01:00",
+      "end": "2026-12-06",
+      "generated_at": "2026-12-06T09:42:26+01:00",
       "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 2 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [],
       "updates": [
@@ -686,10 +686,7 @@
         "daterade milstolpar",
         "finansierings- och riskdata"
       ],
-      "source_errors": [
-        "RSS-sökning kunde inte läsas: HTTP Error 429: Too Many Requests",
-        "RSS-sökning kunde inte läsas: HTTP Error 429: Too Many Requests"
-      ],
+      "source_errors": [],
       "note": "Automatiskt sammanställda rubriker och källgranskade dataposter; inte fulltextbevakning av all nyhetsrapportering. Endast uttryckligen källgranskade poster markeras verifierade.",
       "stock_change": {
         "symbol": "SYNACT.ST",
