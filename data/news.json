@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:46:00+01:00",
+  "updated_at": "2026-12-06T09:45:27+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -415,6 +415,28 @@
     },
     {
       "date": "2026-09-07",
+      "title": "Stockholmsbörsen steg 0,2% — Synact rusade - Placera.se",
+      "category": "Övrigt",
+      "summary": "",
+      "source": "Placera.se",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUNwbzBkaGdObmhSNjlaVVY2WTJVUXJpTml0a3FsX2VwakFNNkxPSktIWkd2QlloTS1BVXBDRlRnMlpzNGREWlEzaTIxRHdMdkpQVklITnYzcUJ5Q0prZEZfQnk0Sm1lS3RyUXBud1lHek9MamZsaW55Mm16YVYySlRmdHlrREhJdFhUaXltLVl3cTJoWV94TUQ4RDM?oc=5",
+      "verified": false,
+      "origin": "rubrik",
+      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUNwbzBkaGdObmhSNjlaVVY2WTJVUXJpTml0a3FsX2VwakFNNkxPSktIWkd2QlloTS1BVXBDRlRnMlpzNGREWlEzaTIxRHdMdkpQVklITnYzcUJ5Q0prZEZfQnk0Sm1lS3RyUXBud1lHek9MamZsaW55Mm16YVYySlRmdHlrREhJdFhUaXltLVl3cTJoWV94TUQ4RDM?oc=5",
+          "title": "Stockholmsbörsen steg 0,2% — Synact rusade - Placera.se",
+          "source": "Placera.se",
+          "language": ""
+        }
+      ],
+      "match_titles": [
+        "stockholmsbörsen steg 0 2 synact rusade placera se"
+      ]
+    },
+    {
+      "date": "2026-09-07",
       "title": "Ytterligare analys av fas 2b-studien ADVANCE stärker resultaten från fas 2b-studien EXPAND och stödjer utveckling i fas 3 - diskussioner med FDA om studiedesign planeras till Q4 2026",
       "category": "Studie och resultat",
       "summary": "",
@@ -435,28 +457,6 @@
           "source": "MFN · bolagets pressmeddelande",
           "language": "sv"
         }
-      ]
-    },
-    {
-      "date": "2026-09-07",
-      "title": "Stockholmsbörsen steg 0,2% — Synact rusade - Placera.se",
-      "category": "Övrigt",
-      "summary": "",
-      "source": "Placera.se",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUNwbzBkaGdObmhSNjlaVVY2WTJVUXJpTml0a3FsX2VwakFNNkxPSktIWkd2QlloTS1BVXBDRlRnMlpzNGREWlEzaTIxRHdMdkpQVklITnYzcUJ5Q0prZEZfQnk0Sm1lS3RyUXBud1lHek9MamZsaW55Mm16YVYySlRmdHlrREhJdFhUaXltLVl3cTJoWV94TUQ4RDM?oc=5",
-      "verified": false,
-      "origin": "rubrik",
-      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUNwbzBkaGdObmhSNjlaVVY2WTJVUXJpTml0a3FsX2VwakFNNkxPSktIWkd2QlloTS1BVXBDRlRnMlpzNGREWlEzaTIxRHdMdkpQVklITnYzcUJ5Q0prZEZfQnk0Sm1lS3RyUXBud1lHek9MamZsaW55Mm16YVYySlRmdHlrREhJdFhUaXltLVl3cTJoWV94TUQ4RDM?oc=5",
-          "title": "Stockholmsbörsen steg 0,2% — Synact rusade - Placera.se",
-          "source": "Placera.se",
-          "language": ""
-        }
-      ],
-      "match_titles": [
-        "stockholmsbörsen steg 0 2 synact rusade placera se"
       ]
     },
     {
