@@ -91,6 +91,15 @@
   ],
   "latest_items": [
     {
+      "title": "Åtta flaggor totalt för Immunovias nyemission - Affärsvärlden",
+      "date": "2026-11-26",
+      "source": "Affärsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXB3V3VYY3RjNFJHYWhKNVVyWWt3SllPODBuczVPa1hfVFJQWkFXRmExWHpEYjMzMHhVaXRxWjNNZVpGa3ppa3Ria1YwM0JxV2MybEVXaHBvc3JxVjJVeTl3cFNKNE56dlNoc09mZjFnS3M2YWJ6RTF6SkpMTTBkQThVYlF1QU5vLWc?oc=5",
+      "category": "jämförelsebolag",
+      "official": false,
+      "signal": "emission"
+    },
+    {
       "title": "SynAct Pharma påkallar andra tranchen av Fenja Capital II A/S finansieringsfacilitet samt beslutar om en riktad emission av konvertibler till Fenja - SynAct Pharma",
       "date": "2026-11-18",
       "source": "SynAct Pharma",
@@ -206,18 +215,19 @@
       "category": "omvärld",
       "official": false,
       "signal": "kliniskt / regulatoriskt"
-    },
-    {
-      "title": "BioVal™ analysis: SynAct's RA project valued at SEK 2.7B - Biostock",
-      "date": "2026-11-03",
-      "source": "Biostock",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMjdoM1llcFVFcm1LRDA3NXBLRjAwSEkyXzgtZzlUQWJ2M0JJZTJtSWRvY2VGXzNXYjcwLXpIem1XQ09rN3FhaldoWmExQVhpcW9pa2FnRGZzUFJKTW5qblgxZ055dTgtNU02QlJ6ck9WNUFN?oc=5",
-      "category": "omvärld",
-      "official": false,
-      "signal": "övrigt"
     }
   ],
-  "review_needed": [],
+  "review_needed": [
+    {
+      "title": "Åtta flaggor totalt för Immunovias nyemission - Affärsvärlden",
+      "date": "2026-11-26",
+      "source": "Affärsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXB3V3VYY3RjNFJHYWhKNVVyWWt3SllPODBuczVPa1hfVFJQWkFXRmExWHpEYjMzMHhVaXRxWjNNZVpGa3ppa3Ria1YwM0JxV2MybEVXaHBvc3JxVjJVeTl3cFNKNE56dlNoc09mZjFnS3M2YWJ6RTF6SkpMTTBkQThVYlF1QU5vLWc?oc=5",
+      "category": "jämförelsebolag",
+      "official": false,
+      "signal": "emission"
+    }
+  ],
   "emission_detected": [],
   "review_warning": "Detta är en regelstyrd bedömningsmodell, inte ett objektivt förutsagt utfall. Tidsfaktorn uppdateras automatiskt. RSS och officiell presslista bevakas men rubriker kan varken ersätta rapportläsning eller garantera att alla nyheter hittas. Nya villkor, kassavärden och eventuella emissioner måste verifieras mot fullständiga originalbesked innan prognosen omkalibreras.",
   "sources": {
@@ -293,6 +303,6 @@
       "category": "new_debt"
     }
   ],
-  "alerts_checked_at": "2026-12-07T09:58:06+01:00",
+  "alerts_checked_at": "2026-12-07T12:38:59+01:00",
   "alerts_source_status": "flöden kontrollerade, inte heltäckande"
 }
