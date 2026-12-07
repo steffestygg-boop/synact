@@ -38,6 +38,17 @@
 .finance-summary .finance-status { font-weight: 650; }
 .finance-summary .finance-sources { margin: 14px 0 0; font-size: 0.88em; }
 .finance-summary .finance-sources a { text-decoration: underline; text-underline-offset: .15em; }
+[data-surface="timeline"] .current-quarter-label {
+  margin: 0.75rem 0 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+[data-surface="timeline"] .timeline .axis span[aria-current="date"] {
+  background: #0b625a;
+  color: #fff;
+  border-radius: 0.35rem;
+  font-weight: 750;
+}
 </style>
 </head>
 <body class="desk">
@@ -178,6 +189,7 @@
   </div>
 </div>
 <div class="timeline-overview"><span id="milestone-count">Laddar händelser …</span><span>Sidled för fler år <span aria-hidden="true">↔</span></span></div>
+<p class="current-quarter-label" id="current-quarter" hidden></p>
 <div class="timeline-scroll" id="timeline-scroll"><div class="timeline" id="timeline"><div class="axis-filler"></div><div class="axis" id="timeline-axis"></div></div></div>
 
 </section>
@@ -369,6 +381,18 @@ const periodEraMap={
  done:Array.from({length:13},(_,i)=>i),
  future:[12,13,14,15,16]
 };
+const quarterDateParts = new Intl.DateTimeFormat('sv-SE', {
+ timeZone: 'Europe/Stockholm',
+ year: 'numeric',
+ month: 'numeric'
+}).formatToParts(new Date());
+const quarterYear = quarterDateParts.find(part => part.type === 'year').value;
+const quarterMonth = Number(quarterDateParts.find(part => part.type === 'month').value);
+const currentTimelineQuarter = 'Q' + Math.ceil(quarterMonth / 3) + ' ' + quarterYear;
+const quarterLabel = document.getElementById('current-quarter');
+quarterLabel.textContent = 'Innevarande kvartal: ' + currentTimelineQuarter;
+quarterLabel.hidden = false;
+
 function renderTimeline(){
  const board=document.getElementById('timeline');
  const axis=document.getElementById('timeline-axis');
@@ -376,7 +400,14 @@ function renderTimeline(){
  board.querySelectorAll('.trackrow').forEach(x=>x.remove());
  axis.replaceChildren();
  board.style.setProperty('--timeline-count',periodEras.length);
- for(const era of periodEras){const tick=document.createElement('span');tick.textContent=eras[era]||'?';axis.append(tick);}
+ for (const era of periodEras) {
+  const tick = document.createElement('span');
+  const label = eras[era] || '?';
+  const isCurrent = label === currentTimelineQuarter;
+  tick.textContent = isCurrent ? label + ' · Nu' : label;
+  if (isCurrent) tick.setAttribute('aria-current', 'date');
+  axis.append(tick);
+ }
  let shown=0;
  for(const [track,label] of tracks){
   if(!selected.has(track))continue;
