@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:45:27+01:00",
+  "updated_at": "2026-12-07T10:25:23+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -365,6 +365,28 @@
           "source": "MFN · bolagets pressmeddelande",
           "language": "sv"
         }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "title": "Synact Pharma: gains WHO dengue validation for resomelagon - Edison",
+      "category": "Analys och marknad",
+      "summary": "",
+      "source": "Börsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc0FYMWFqb2dFMWVhc2d6NnNKZ3h2VnNhOENZbzJuSGtJMTJLMU8xUnlVRWV4aks4bTlYd2Y4cWFIMWd0MkczalcyeEx3YklNRENIRE04S3hkM1NBN21hWjZhOWxiZHYtRm82dHRtS3JkU3VsZ2ZWajlQbkQtVlhQTVRVWGdJWnhaRmdvdTRmT0V3Z1czajVFUzZIeTBhdw?oc=5",
+      "verified": false,
+      "origin": "rubrik",
+      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc0FYMWFqb2dFMWVhc2d6NnNKZ3h2VnNhOENZbzJuSGtJMTJLMU8xUnlVRWV4aks4bTlYd2Y4cWFIMWd0MkczalcyeEx3YklNRENIRE04S3hkM1NBN21hWjZhOWxiZHYtRm82dHRtS3JkU3VsZ2ZWajlQbkQtVlhQTVRVWGdJWnhaRmdvdTRmT0V3Z1czajVFUzZIeTBhdw?oc=5",
+          "title": "Synact Pharma: gains WHO dengue validation for resomelagon - Edison",
+          "source": "Börsvärlden",
+          "language": "en"
+        }
+      ],
+      "match_titles": [
+        "synact pharma gains who dengue validation for resomelagon edison"
       ]
     },
     {
