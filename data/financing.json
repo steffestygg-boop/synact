@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:35:56+01:00",
+  "updated_at": "2026-12-07T09:58:06+01:00",
   "based_on_report": "2026-09-30",
   "automated_checked": true,
   "coverage_status": "källor_kontrollerade_inga_nya_finansfakta",
@@ -12,11 +12,11 @@
     "officiell presslista"
   ],
   "failed_sources": [],
-  "days_since_report": 63,
-  "months_to_company_runway_proxy": 10.0,
+  "days_since_report": 68,
+  "months_to_company_runway_proxy": 9.8,
   "methodology_version": "1.4.0-fenja-full-draw",
   "cash_bridge": {
-    "as_of_date": "2026-12-02",
+    "as_of_date": "2026-12-07",
     "report_date": "2026-09-30",
     "reported_cash_msek": 42.364,
     "additional_fenja_gross_msek": 50.0,
@@ -43,19 +43,19 @@
   },
   "risk": {
     "months_3": {
-      "percent": 12.5,
-      "low": 7.9,
-      "high": 18.7
+      "percent": 12.6,
+      "low": 8.0,
+      "high": 18.9
     },
     "months_6": {
-      "percent": 28.3,
-      "low": 18.6,
-      "high": 40.3
+      "percent": 28.6,
+      "low": 18.8,
+      "high": 40.6
     },
     "months_12": {
-      "percent": 60.6,
-      "low": 43.8,
-      "high": 76.4
+      "percent": 60.9,
+      "low": 44.1,
+      "high": 76.6
     }
   },
   "partner_dd_assessment": {
@@ -90,15 +90,6 @@
     "Julibeskedet anger ett tak på 10 % av börsvärdet för totalt utnyttjande. Dagens besked förklarar inte hur detta tillämpats vid fullt uttag. Undantag, ändrade villkor eller annan beräkningsgrund är inte bekräftade. Den tidigare kursbaserade kalkylen används därför inte som verifierad lånebegränsning."
   ],
   "latest_items": [
-    {
-      "title": "Åtta flaggor totalt för Immunovias nyemission - Affärsvärlden",
-      "date": "2026-11-26",
-      "source": "Affärsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXB3V3VYY3RjNFJHYWhKNVVyWWt3SllPODBuczVPa1hfVFJQWkFXRmExWHpEYjMzMHhVaXRxWjNNZVpGa3ppa3Ria1YwM0JxV2MybEVXaHBvc3JxVjJVeTl3cFNKNE56dlNoc09mZjFnS3M2YWJ6RTF6SkpMTTBkQThVYlF1QU5vLWc?oc=5",
-      "category": "jämförelsebolag",
-      "official": false,
-      "signal": "emission"
-    },
     {
       "title": "SynAct Pharma påkallar andra tranchen av Fenja Capital II A/S finansieringsfacilitet samt beslutar om en riktad emission av konvertibler till Fenja - SynAct Pharma",
       "date": "2026-11-18",
@@ -215,19 +206,18 @@
       "category": "omvärld",
       "official": false,
       "signal": "kliniskt / regulatoriskt"
-    }
-  ],
-  "review_needed": [
+    },
     {
-      "title": "Åtta flaggor totalt för Immunovias nyemission - Affärsvärlden",
-      "date": "2026-11-26",
-      "source": "Affärsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXB3V3VYY3RjNFJHYWhKNVVyWWt3SllPODBuczVPa1hfVFJQWkFXRmExWHpEYjMzMHhVaXRxWjNNZVpGa3ppa3Ria1YwM0JxV2MybEVXaHBvc3JxVjJVeTl3cFNKNE56dlNoc09mZjFnS3M2YWJ6RTF6SkpMTTBkQThVYlF1QU5vLWc?oc=5",
-      "category": "jämförelsebolag",
+      "title": "BioVal™ analysis: SynAct's RA project valued at SEK 2.7B - Biostock",
+      "date": "2026-11-03",
+      "source": "Biostock",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMjdoM1llcFVFcm1LRDA3NXBLRjAwSEkyXzgtZzlUQWJ2M0JJZTJtSWRvY2VGXzNXYjcwLXpIem1XQ09rN3FhaldoWmExQVhpcW9pa2FnRGZzUFJKTW5qblgxZ055dTgtNU02QlJ6ck9WNUFN?oc=5",
+      "category": "omvärld",
       "official": false,
-      "signal": "emission"
+      "signal": "övrigt"
     }
   ],
+  "review_needed": [],
   "emission_detected": [],
   "review_warning": "Detta är en regelstyrd bedömningsmodell, inte ett objektivt förutsagt utfall. Tidsfaktorn uppdateras automatiskt. RSS och officiell presslista bevakas men rubriker kan varken ersätta rapportläsning eller garantera att alla nyheter hittas. Nya villkor, kassavärden och eventuella emissioner måste verifieras mot fullständiga originalbesked innan prognosen omkalibreras.",
   "sources": {
@@ -253,7 +243,7 @@
       "title": "Finansieringshorisonten närmar sig",
       "detail": "Omkring 9.8 månader till modellens konservativa riktmärke 2027-10-01. Det är INTE en verifierad dag då kassan tar slut; bolagets egen prognos och tidsfaktorn är redan inräknade i riskmodellen.",
       "source": "https://www.synactpharma.com/en/synact-pharma-publishes-q3-2026-interim-results/",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "status": "Beräknad från verifierad bolagsprognos",
       "next_step": "Kontrollera ny likviditetsprognos i kommande kvartalsrapport.",
       "category": "runway"
@@ -303,6 +293,6 @@
       "category": "new_debt"
     }
   ],
-  "alerts_checked_at": "2026-12-06T12:28:07+01:00",
+  "alerts_checked_at": "2026-12-07T09:58:06+01:00",
   "alerts_source_status": "flöden kontrollerade, inte heltäckande"
 }
