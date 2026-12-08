@@ -100,15 +100,6 @@
       "signal": "emission"
     },
     {
-      "title": "SynAct Pharma påkallar andra tranchen av Fenja Capital II A/S finansieringsfacilitet samt beslutar om en riktad emission av konvertibler till Fenja - SynAct Pharma",
-      "date": "2026-11-18",
-      "source": "SynAct Pharma",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNSEI2N3pVSS0tX1Fva3l1cmVHTzZuQWs4bEhVUUQyZ053eUZWYk1PTXZRX3gta0ZOZkhzUmk3cXN2UzlkVnB4T1VJQ09wemdOcjdXQlphRUpBU1dER1VVdU1zeENjcjdrNDNJY1F1OHpZRVFiU3Faa01xbTU2YVI3NDNGaGVYdEJmZXZVeTQ0MklVQUJwTjBRUzM1bFFSUEt5N3ZvWHlOZ3d5LTB3RzliTDNnUVRYTmdYd0luMlBEQmxpWVJDWWt3WXVySDVYRGdGZVBaRHhwTnBHaFdyN1NrZzNLOFlpQTEyUkY1RzdiX3dvSTRjcXR5WkhPWG9xNV9YY1RQQzR5T2pIYzl1?oc=5",
-      "category": "bolaget",
-      "official": true,
-      "signal": "finansiering"
-    },
-    {
       "title": "Valberedning utsedd inför årsstämman 2027 i SynAct Pharma AB - SynAct Pharma",
       "date": "2026-11-18",
       "source": "SynAct Pharma",
@@ -116,6 +107,15 @@
       "category": "bolaget",
       "official": true,
       "signal": "övrigt"
+    },
+    {
+      "title": "SynAct Pharma påkallar andra tranchen av Fenja Capital II A/S finansieringsfacilitet samt beslutar om en riktad emission av konvertibler till Fenja - SynAct Pharma",
+      "date": "2026-11-18",
+      "source": "SynAct Pharma",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNSEI2N3pVSS0tX1Fva3l1cmVHTzZuQWs4bEhVUUQyZ053eUZWYk1PTXZRX3gta0ZOZkhzUmk3cXN2UzlkVnB4T1VJQ09wemdOcjdXQlphRUpBU1dER1VVdU1zeENjcjdrNDNJY1F1OHpZRVFiU3Faa01xbTU2YVI3NDNGaGVYdEJmZXZVeTQ0MklVQUJwTjBRUzM1bFFSUEt5N3ZvWHlOZ3d5LTB3RzliTDNnUVRYTmdYd0luMlBEQmxpWVJDWWt3WXVySDVYRGdGZVBaRHhwTnBHaFdyN1NrZzNLOFlpQTEyUkY1RzdiX3dvSTRjcXR5WkhPWG9xNV9YY1RQQzR5T2pIYzl1?oc=5",
+      "category": "bolaget",
+      "official": true,
+      "signal": "finansiering"
     },
     {
       "title": "Immunovias nyemission: Ny flagga och två upplysningar - Affärsvärlden",
@@ -133,6 +133,24 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLW84QnRURVQxTFVZSTFNZTlIV0txMm83OTZFbGd6bmJ0SWZVUjVtRmRmVHFsNm1iNm9jc2Rvd0FuQ25teHhJaVhWU0FTSUhMSmc0OGRDbUprdlhIUTJicDBoLWh3QzlrOC1pWWxoWmlJY25QOUxwNW5BaVFvU2E3Rzd3a0xJQV9s?oc=5",
       "category": "bolaget",
       "official": true,
+      "signal": "övrigt"
+    },
+    {
+      "title": "Oncopeptides, Novo and Zealand clear the European Commission while Cereno plunges on rights issue – the Nordic Pulse | 2026:46 - Biostock",
+      "date": "2026-11-16",
+      "source": "Biostock",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlZGOGQzLWY5Sjl6ZnFOZFFUV3FBVXNaTjVjcnkwSWQ1VnpQd3hKSllnelFPdHhieE96aEJJN2Q5cWI2RXNESXQwOER6YldiV005M3lMSVF2U1FPcnN5Z2lEUUF4SjhGaWZYX0R6bl8tcDRJRGVEYk1MM1MyMk9DSkY3VDRfQ1RjWENSX1ktQnRzbGZybUZUSGgxY1prczZTR2QxZ2tWVGtGcnRMbW1mdTQ1aXBGc192QmVfN3dIZw?oc=5",
+      "category": "jämförelsebolag",
+      "official": false,
+      "signal": "emission"
+    },
+    {
+      "title": "Cereno Scientific: More runway, more opportunity - Edison - Börsvärlden",
+      "date": "2026-11-16",
+      "source": "Börsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYVZNek81RDhYclNMbkpZZFNYR0dDSjVIX3FJU0hBRnR0MktJZWtDUzgwWUpUeW1SY1NTa2NVVHZySngwUkNENHRzTngxREdiYXNWVGZ4R0NXcGtpRzR4dDRNZE4yQnRkcU9pQ2tTMnplUWZtMEVVSExGWkFoWGQ2czRuM3FJQ0NUM1hLeVUxdw?oc=5",
+      "category": "jämförelsebolag",
+      "official": false,
       "signal": "övrigt"
     },
     {
@@ -197,24 +215,6 @@
       "category": "bolaget",
       "official": true,
       "signal": "övrigt"
-    },
-    {
-      "title": "SynAct Pharma publicerar delårsrapport för tredje kvartalet 2026 - SynAct Pharma",
-      "date": "2026-11-03",
-      "source": "SynAct Pharma",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFllOHBWSWhvc1Q4bXNWWEdqRTJzTE5qclBxajNJZWlrM3djMDZ4bzk5cWNCQUtNcG5NRHNPRUZMRTVkWjRBR2JHWTl0eDNDYXpHWGowRWJBVm5xOWt1MkNLb3htMHoxMFpJUmlKd3Z6OEJ2UTlfX2dleEJMYS14Z21XTXZ3LXhTY3F3SkFTaWVSYkQ1dVNUbUlNekEwUQ?oc=5",
-      "category": "bolaget",
-      "official": true,
-      "signal": "rapport"
-    },
-    {
-      "title": "SynAct skärper sina fas III-planer för resomelagon - Biostock",
-      "date": "2026-11-03",
-      "source": "Biostock",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFZaSjJzeWJfak1OcU9vQWtFTFNmVXJNMzZCV3FOeHN4anh5UzdMUEx2aVNQYkczNVZwb0ZnWUFYNzctbzlwbDh1X29uYk1SMUdlMEpQbkhhaDZvVkhlQWRhSmdfbnpMbDMwdzJlUmphOVMxcGNMTlRKOFowY3RhdW1qdG5sdw?oc=5",
-      "category": "omvärld",
-      "official": false,
-      "signal": "kliniskt / regulatoriskt"
     }
   ],
   "review_needed": [
@@ -253,7 +253,7 @@
       "title": "Finansieringshorisonten närmar sig",
       "detail": "Omkring 9.8 månader till modellens konservativa riktmärke 2027-10-01. Det är INTE en verifierad dag då kassan tar slut; bolagets egen prognos och tidsfaktorn är redan inräknade i riskmodellen.",
       "source": "https://www.synactpharma.com/en/synact-pharma-publishes-q3-2026-interim-results/",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "status": "Beräknad från verifierad bolagsprognos",
       "next_step": "Kontrollera ny likviditetsprognos i kommande kvartalsrapport.",
       "category": "runway"
@@ -303,6 +303,6 @@
       "category": "new_debt"
     }
   ],
-  "alerts_checked_at": "2026-12-07T12:38:59+01:00",
+  "alerts_checked_at": "2026-12-08T12:35:55+01:00",
   "alerts_source_status": "flöden kontrollerade, inte heltäckande"
 }
