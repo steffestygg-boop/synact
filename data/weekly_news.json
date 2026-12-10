@@ -3,7 +3,7 @@
   "company": "SynAct Pharma",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-10T10:58:01+01:00",
+  "updated_at": "2026-12-10T16:38:57+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-10",
-      "generated_at": "2026-12-10T10:58:01+01:00",
+      "generated_at": "2026-12-10T16:38:57+01:00",
       "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [],
       "updates": [
@@ -688,9 +688,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 12.12,
         "latest_date": "2026-12-10",
-        "latest": 11.16,
-        "change_sek": -0.96,
-        "change_percent": -7.92,
+        "latest": 11.32,
+        "change_sek": -0.8,
+        "change_percent": -6.6,
         "source_url": "https://finance.yahoo.com/quote/SYNACT.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
