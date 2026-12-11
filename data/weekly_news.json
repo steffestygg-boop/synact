@@ -3,7 +3,7 @@
   "company": "SynAct Pharma",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-11T10:44:51+01:00",
+  "updated_at": "2026-12-11T15:20:26+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,9 +12,36 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-11",
-      "generated_at": "2026-12-11T10:44:50+01:00",
+      "generated_at": "2026-12-11T15:20:26+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
+        {
+          "date": "2026-12-11",
+          "title": "Avanza Pensions aktieinnehav i SynAct under 10 procent",
+          "category": "Ägarförändringar",
+          "summary": "Efter kunders försäljningar den 10 december uppgick Avanza Pensions aktieinnehav till 5 615 566 aktier, motsvarande 9,98963 %. Med kontantavräknade instrument inräknade var det flaggade innehavet 10,10286 %.",
+          "source": "Finansinspektionen · Avanzas flaggningsanmälan",
+          "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-synact-pharma-ab-f0fa0e14",
+          "verified": true,
+          "origin": "källgranskad",
+          "source_note": "Manuellt källgranskad post",
+          "match_titles": [
+            "avanza pensions aktieinnehav i synact under 10 procent",
+            "finansinspektionen flaggningsmeddelande i synact pharma ab"
+          ],
+          "sources": [
+            {
+              "url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-synact-pharma-ab-f0fa0e14",
+              "title": "Avanza Pensions aktieinnehav i SynAct under 10 procent",
+              "source": "Finansinspektionen · Avanzas flaggningsanmälan",
+              "language": "sv"
+            }
+          ],
+          "details": "Aktieinnehavet minskade med 13 896 aktier från 5 629 462. Enligt anmälan avyttrade försäkringskunder aktierna via depåfullmakt. De kontantavräknade instrumenten motsvarade 63 653 aktier enligt flaggningen.",
+          "importance": "",
+          "key_facts": [],
+          "editorial_verified": true
+        },
         {
           "date": "2026-12-11",
           "title": "Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning",
