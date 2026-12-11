@@ -3,7 +3,7 @@
   "company": "SynAct Pharma",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-11T10:19:37+01:00",
+  "updated_at": "2026-12-11T10:20:30+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-11",
-      "generated_at": "2026-12-11T10:19:37+01:00",
+      "generated_at": "2026-12-11T10:20:30+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -36,6 +36,12 @@
               "title": "Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning",
               "source": "SynAct Pharma",
               "language": "sv"
+            },
+            {
+              "url": "https://mfn.se/a/synact-pharma/synact-pharmas-valberedning-infor-arsstamman-2027",
+              "title": "SynAct Pharmas valberedning inför årsstämman 2027",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": ""
             }
           ],
           "details": "Övriga ledamöter är Anders Kronborg, Niels Ankerstjerne Sloth och Mark Gandrup.",
@@ -716,10 +722,10 @@
         "symbol": "SYNACT.ST",
         "baseline_date": "2026-12-04",
         "baseline": 12.12,
-        "latest_date": "2026-12-10",
-        "latest": 11.32,
-        "change_sek": -0.8,
-        "change_percent": -6.6,
+        "latest_date": "2026-12-11",
+        "latest": 11.1,
+        "change_sek": -1.02,
+        "change_percent": -8.42,
         "source_url": "https://finance.yahoo.com/quote/SYNACT.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
@@ -3832,5 +3838,18 @@
       "note": "Automatiskt sammanställda rubriker och källgranskade dataposter; inte fulltextbevakning av all nyhetsrapportering. Endast uttryckligen källgranskade poster markeras verifierade."
     }
   ],
-  "pending_reviews": []
+  "pending_reviews": [
+    {
+      "date": "2026-12-11",
+      "title": "SynAct Pharma’s Nomination Committee ahead of the 2027 Annual General Meeting",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharmas-nomination-committee-ahead-of-the-2027-annual-general-meeting",
+      "origin": "bolagsflöde"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "SynAct Pharmas valberedning inför årsstämman 2027",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharmas-valberedning-infor-arsstamman-2027",
+      "origin": "bolagsflöde"
+    }
+  ]
 }
