@@ -3,7 +3,7 @@
   "company": "SynAct Pharma",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-10T16:38:57+01:00",
+  "updated_at": "2026-12-11T10:19:37+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -11,10 +11,39 @@
       "week": 50,
       "year": 2026,
       "start": "2026-12-07",
-      "end": "2026-12-10",
-      "generated_at": "2026-12-10T16:38:57+01:00",
-      "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
-      "events": [],
+      "end": "2026-12-11",
+      "generated_at": "2026-12-11T10:19:37+01:00",
+      "intro": "Veckans tydligaste källanknutna besked: Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "events": [
+        {
+          "date": "2026-12-11",
+          "title": "Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning",
+          "category": "Bolagsledning och styrelse",
+          "summary": "Thomas Ringberg tar över Jacob Eriksens plats i valberedningen. Årsstämman hålls den 10 juni 2027.",
+          "source": "SynAct Pharma",
+          "url": "https://www.synactpharma.com/sv/synact-pharmas-valberedning-infor-arsstamman-2027/",
+          "verified": true,
+          "origin": "källgranskad",
+          "source_note": "Manuellt källgranskad post",
+          "match_titles": [
+            "synact pharma s nomination committee ahead of the 2027 annual general meeting",
+            "synact pharmas valberedning inför årsstämman 2027",
+            "thomas ringberg ersätter jacob eriksen i synacts valberedning"
+          ],
+          "sources": [
+            {
+              "url": "https://www.synactpharma.com/sv/synact-pharmas-valberedning-infor-arsstamman-2027/",
+              "title": "Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning",
+              "source": "SynAct Pharma",
+              "language": "sv"
+            }
+          ],
+          "details": "Övriga ledamöter är Anders Kronborg, Niels Ankerstjerne Sloth och Mark Gandrup.",
+          "importance": "",
+          "key_facts": [],
+          "editorial_verified": true
+        }
+      ],
       "updates": [
         {
           "title": "Emissionsbarometern uppdaterad",
@@ -2128,7 +2157,7 @@
           "date": "2026-11-18",
           "title": "SynAct utser valberedning inför årsstämman 2027",
           "category": "Övrigt",
-          "summary": "Valberedningen inför årsstämman den 10 juni består av styrelseordföranden och representanter för TJ Biotech, Sanos Group och Hunter Capital.",
+          "summary": "När valberedningen utsågs i november ingick styrelseordföranden och representanter för TJ Biotech, Sanos Group och Hunter Capital.",
           "source": "SynAct Pharma",
           "url": "https://mfn.se/a/synact-pharma/valberedning-utsedd-infor-arsstamman-2027-i-synact-pharma-ab",
           "verified": true,
