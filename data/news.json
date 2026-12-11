@@ -547,18 +547,5 @@
     }
   ],
   "source_errors": [],
-  "pending_reviews": [
-    {
-      "date": "2026-12-11",
-      "title": "SynAct Pharma’s Nomination Committee ahead of the 2027 Annual General Meeting",
-      "url": "https://mfn.se/a/synact-pharma/synact-pharmas-nomination-committee-ahead-of-the-2027-annual-general-meeting",
-      "origin": "bolagsflöde"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "SynAct Pharmas valberedning inför årsstämman 2027",
-      "url": "https://mfn.se/a/synact-pharma/synact-pharmas-valberedning-infor-arsstamman-2027",
-      "origin": "bolagsflöde"
-    }
-  ]
+  "pending_reviews": []
 }
