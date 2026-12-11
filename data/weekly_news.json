@@ -3,7 +3,7 @@
   "company": "SynAct Pharma",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-11T10:40:16+01:00",
+  "updated_at": "2026-12-11T10:44:51+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-11",
-      "generated_at": "2026-12-11T10:40:16+01:00",
+      "generated_at": "2026-12-11T10:44:50+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -723,9 +723,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 12.12,
         "latest_date": "2026-12-11",
-        "latest": 11.06,
-        "change_sek": -1.06,
-        "change_percent": -8.75,
+        "latest": 11.1,
+        "change_sek": -1.02,
+        "change_percent": -8.42,
         "source_url": "https://finance.yahoo.com/quote/SYNACT.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }

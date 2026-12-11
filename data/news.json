@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:19:37+01:00",
+  "updated_at": "2026-12-11T10:44:48+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -23,6 +23,12 @@
           "title": "Thomas Ringberg ersätter Jacob Eriksen i SynActs valberedning",
           "source": "SynAct Pharma",
           "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/a/synact-pharma/synact-pharmas-valberedning-infor-arsstamman-2027",
+          "title": "SynAct Pharmas valberedning inför årsstämman 2027",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": ""
         }
       ],
       "details": "Övriga ledamöter är Anders Kronborg, Niels Ankerstjerne Sloth och Mark Gandrup.",
@@ -355,19 +361,19 @@
       "category": "Övrigt",
       "summary": "",
       "source": "Biostock",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR3pFTnMxalUtQkZDc0NSemlDWFRJcEowbVhseTE4ek82NHU4N2E2OHVTdXA4d2l5MVVaWXU5ZmlmYkhrcHlUeERvVnlYNEd5cXNHMGRGYjlMSC1SU1hIZ1VrVWx2clI5WEJUVldCX1QtRWhUbHZ5aEY0TGp2Q24yOXRR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9od3F6aHZHR3BUQjVkZ3BfamNfU0M3MnI5MEVzNDUzT2ZobkdTLVJ5c3k0V19MTUx5OGVKck5UYUZleTFiMVYwR2FlSVFrM08xbDJsellFZ3NmZWdKSW1uTUVKc1dtWmtqbjhHRDVOXzRBS1FsaV84ckMwVFRUUQ?oc=5",
       "verified": false,
       "origin": "rubrik",
       "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR3pFTnMxalUtQkZDc0NSemlDWFRJcEowbVhseTE4ek82NHU4N2E2OHVTdXA4d2l5MVVaWXU5ZmlmYkhrcHlUeERvVnlYNEd5cXNHMGRGYjlMSC1SU1hIZ1VrVWx2clI5WEJUVldCX1QtRWhUbHZ5aEY0TGp2Q24yOXRR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9od3F6aHZHR3BUQjVkZ3BfamNfU0M3MnI5MEVzNDUzT2ZobkdTLVJ5c3k0V19MTUx5OGVKck5UYUZleTFiMVYwR2FlSVFrM08xbDJsellFZ3NmZWdKSW1uTUVKc1dtWmtqbjhHRDVOXzRBS1FsaV84ckMwVFRUUQ?oc=5",
           "title": "SynAct Pharma | Investing in Life Science 2026",
           "source": "Biostock",
           "language": "en"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9od3F6aHZHR3BUQjVkZ3BfamNfU0M3MnI5MEVzNDUzT2ZobkdTLVJ5c3k0V19MTUx5OGVKck5UYUZleTFiMVYwR2FlSVFrM08xbDJsellFZ3NmZWdKSW1uTUVKc1dtWmtqbjhHRDVOXzRBS1FsaV84ckMwVFRUUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR3pFTnMxalUtQkZDc0NSemlDWFRJcEowbVhseTE4ek82NHU4N2E2OHVTdXA4d2l5MVVaWXU5ZmlmYkhrcHlUeERvVnlYNEd5cXNHMGRGYjlMSC1SU1hIZ1VrVWx2clI5WEJUVldCX1QtRWhUbHZ5aEY0TGp2Q24yOXRR?oc=5",
           "title": "SynAct Pharma | Investing in Life Science 2026",
           "source": "Biostock",
           "language": "en"
@@ -541,5 +547,18 @@
     }
   ],
   "source_errors": [],
-  "pending_reviews": []
+  "pending_reviews": [
+    {
+      "date": "2026-12-11",
+      "title": "SynAct Pharma’s Nomination Committee ahead of the 2027 Annual General Meeting",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharmas-nomination-committee-ahead-of-the-2027-annual-general-meeting",
+      "origin": "bolagsflöde"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "SynAct Pharmas valberedning inför årsstämman 2027",
+      "url": "https://mfn.se/a/synact-pharma/synact-pharmas-valberedning-infor-arsstamman-2027",
+      "origin": "bolagsflöde"
+    }
+  ]
 }
