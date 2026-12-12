@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from news_groups import group_news
+from news_groups import group_news, group_with_sources
 
 
 class NewsGroupingTests(unittest.TestCase):
@@ -71,3 +71,19 @@ class NewsGroupingTests(unittest.TestCase):
             ])
         ]
         self.assertEqual(len(group_news(items)), 3)
+
+    def test_swedish_feed_headline_does_not_replace_a_reviewed_summary(self):
+        href = "https://example.org/a/cereno/epimode-poster-2026"
+        reviewed = {
+            "date": "2026-12-11", "title": "Cereno presenterade EPIMODE vid CVCT",
+            "url": href, "verified": True, "editorial_verified": True,
+            "summary": "Det primära effektmåttet utvärderas efter 36 veckor.",
+        }
+        feed = {
+            "date": "2026-12-11", "title": "Cereno presenterar studiens design vid konferensen",
+            "url": href, "verified": False,
+        }
+        self.assertEqual(len(group_with_sources([reviewed, feed], [])), 1)
+        result = group_with_sources([reviewed, feed], [])[0]
+        self.assertTrue(result["verified"])
+        self.assertEqual(result["summary"], reviewed["summary"])

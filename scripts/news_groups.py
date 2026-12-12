@@ -119,11 +119,14 @@ def group_news(items):
     result = []
     for group in groups:
         rows = sorted(group['rows'], key=lambda x: (
+            bool(x.get('summary') and (x.get('editorial_verified') or x.get('verified'))),
             language(x['title'], x['url']) == 'sv', x.get('editorial_verified', False),
             x.get('verified', False), bool(x.get('summary')), x.get('origin') == 'bolagsflöde'), reverse=True)
         lead = dict(next((row for row in rows if row.get('_included')), rows[0]))
-        if language(lead['title'], lead['url']) == 'en' and language(rows[0]['title'], rows[0]['url']) == 'sv':
-            lead['title'] = rows[0]['title']
+        if language(lead['title'], lead['url']) == 'en':
+            swedish = next((row for row in rows if language(row['title'], row['url']) == 'sv'), None)
+            if swedish:
+                lead['title'] = swedish['title']
         refs = {}
         for row in rows:
             for ref in links(row):
