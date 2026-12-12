@@ -7,12 +7,11 @@
     "bolaget: Google News RSS",
     "omvärld: Google News RSS",
     "jämförelsebolag: Google News RSS",
+    "varningssignaler: Google News RSS",
+    "börsmeddelanden: Google News RSS",
     "officiell presslista"
   ],
-  "failed_sources": [
-    "varningssignaler: HTTP Error 429: Too Many Requests",
-    "börsmeddelanden: HTTP Error 429: Too Many Requests"
-  ],
+  "failed_sources": [],
   "days_since_report": 68,
   "months_to_company_runway_proxy": 9.8,
   "methodology_version": "1.4.0-fenja-full-draw",
@@ -99,15 +98,6 @@
       "category": "jämförelsebolag",
       "official": false,
       "signal": "övrigt"
-    },
-    {
-      "title": "BioInvents företrädesemission i december 2026 – datum och villkor - HurBra.se",
-      "date": "2026-12-08",
-      "source": "HurBra.se",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xbnlOZEZRenN3N0tWRENiaW9DQ0k2ZDVHTHNIc2x1aENiS21lOW5IdnhRNDJZUm5uXzdXS29xUEFxbTNjZ0g2Z2lYSVdvRXBnMUp2VmxRZFpFTmRVRUJIT29MOFpYQjJscXB4TWRn?oc=5",
-      "category": "jämförelsebolag",
-      "official": false,
-      "signal": "emission"
     },
     {
       "title": "Alvotech's triple, Lundbeck's rally and Cinclus Pharma's GERD success – the Nordic Pulse | 2026:49 - Biostock",
@@ -209,25 +199,25 @@
       "signal": "övrigt"
     },
     {
-      "title": "Hemnet rasar på oktobersiffror - Affärsvärlden",
+      "title": "Cereno Scientific rasar efter handelsstopp 13 november 2026 - HurBra.se",
       "date": "2026-11-13",
-      "source": "Affärsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGVPMTlWMWJ4NWs4Mlo0X04xVXBfSjBQMXZkSzlTUVZSazFGeGIweG1fWExoWjQyM2NxSGl3X0l6Wl9xZUpFQkYtTXA5R2k1ZjRrbTJzTkNodDk2M0FFRzlTWkxxbEQxNVFadE45NG12MkFyYVE?oc=5",
+      "source": "HurBra.se",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CcFdTR3pIa0NUMnNMUklqX0NpWUNDV3F3RWloSEFZUWNzYWVwMVVFbFllaDRjaXVSNXZqdWFKczhrVktVeHk5R0dxTGVZZEJhaGxkTndOX0NmVUtSSmF0a3ladU42em5vakl1VWtwc3NjUkVz?oc=5",
       "category": "jämförelsebolag",
       "official": false,
       "signal": "övrigt"
-    }
-  ],
-  "review_needed": [
+    },
     {
-      "title": "BioInvents företrädesemission i december 2026 – datum och villkor - HurBra.se",
-      "date": "2026-12-08",
-      "source": "HurBra.se",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xbnlOZEZRenN3N0tWRENiaW9DQ0k2ZDVHTHNIc2x1aENiS21lOW5IdnhRNDJZUm5uXzdXS29xUEFxbTNjZ0g2Z2lYSVdvRXBnMUp2VmxRZFpFTmRVRUJIT29MOFpYQjJscXB4TWRn?oc=5",
+      "title": "Cereno Scientific planerar företrädesemission om 400 miljoner kronor för fortsatt klinisk utveckling - Biostock",
+      "date": "2026-11-12",
+      "source": "Biostock",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmRaek9sMVZyc0Y4MC1EakZQWmRvOHQ5MHE1VlZocGpWN1R1MTRkVzRLUEFRaGFHTHdOMEw2UE9BcjBGbkVXWDhnb2h5c3ZCZ09yNWh4d1BpaU9OdG9GbUJQanpVa25zZUI4azEyWTlyUk9TNlNGeURJWDhHa3lpaldtdlZzMEJZVTFqbjV1ek1RZTJVZUV6M2ZyM0xPcThhUThrRDhHTVVXOW1mRDFlc1NVbHRHWWtFeG5Kb0RMUDczRDN1a0tZVQ?oc=5",
       "category": "jämförelsebolag",
       "official": false,
       "signal": "emission"
-    },
+    }
+  ],
+  "review_needed": [
     {
       "title": "Åtta flaggor totalt för Immunovias nyemission - Affärsvärlden",
       "date": "2026-11-26",
@@ -261,9 +251,9 @@
       "id": "base:runway",
       "level": "bevakning",
       "title": "Finansieringshorisonten närmar sig",
-      "detail": "Omkring 9.7 månader till modellens konservativa riktmärke 2027-10-01. Det är INTE en verifierad dag då kassan tar slut; bolagets egen prognos och tidsfaktorn är redan inräknade i riskmodellen.",
+      "detail": "Omkring 9.6 månader till modellens konservativa riktmärke 2027-10-01. Det är INTE en verifierad dag då kassan tar slut; bolagets egen prognos och tidsfaktorn är redan inräknade i riskmodellen.",
       "source": "https://www.synactpharma.com/en/synact-pharma-publishes-q3-2026-interim-results/",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "status": "Beräknad från verifierad bolagsprognos",
       "next_step": "Kontrollera ny likviditetsprognos i kommande kvartalsrapport.",
       "category": "runway"
@@ -313,6 +303,6 @@
       "category": "new_debt"
     }
   ],
-  "alerts_checked_at": "2026-12-11T13:01:45+01:00",
-  "alerts_source_status": "ofullständig nätkontroll"
+  "alerts_checked_at": "2026-12-12T12:43:28+01:00",
+  "alerts_source_status": "flöden kontrollerade, inte heltäckande"
 }
